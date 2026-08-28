@@ -11,18 +11,35 @@ import {
 } from "@mui/material";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import axios from "axios";
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import React, {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  useMemo,
+} from "react";
 import { useDispatch } from "react-redux";
 import FileMenu from "../components/dialogs/FileMenu";
 import AppLayout from "../components/layout/AppLayout";
 import MessageComponent from "../components/shared/MessageComponent";
 import { server } from "../constants/config";
-import { NEW_MESSAGE } from "../constants/events";
+import {
+  NEW_MESSAGE,
+  MESSAGE_DELIVERED,
+  MESSAGE_READ,
+} from "../constants/events";
 import { useSocketEvents } from "../hooks/hook";
 import { setIsFileMenu } from "../redux/reducers/misc";
+import { removeNewMessagesAlert } from "../redux/reducers/chat";
 import { getSocket } from "../socket";
 
-// API Fetchers
+// Helper to extract sender ID regardless of whether sender is an object or string
+const getSenderId = (sender) => {
+  if (!sender) return null;
+  if (typeof sender === "object") return sender._id || sender.id;
+  return sender;
+};
+
 const fetchChatDetails = async (chatId) => {
   const { data } = await axios.get(
     `${server}/api/v1/chat/${chatId}?populate=true`,
@@ -50,12 +67,17 @@ const Chat = ({ chatId, user }) => {
   const [page, setPage] = useState(1);
   const [fileMenuAnchor, setFileMenuAnchor] = useState(null);
 
+  const currentUserId = useMemo(() => user?._id || user?.id, [user]);
+
+  // Clear popup notification badge for this chat immediately when opened
   useEffect(() => {
     setPage(1);
     setMessage("");
-  }, [chatId]);
+    if (chatId) {
+      dispatch(removeNewMessagesAlert(chatId));
+    }
+  }, [chatId, dispatch]);
 
-  // 1. Fetch Chat Details
   const { data: chatDetailsData, isLoading: isDetailsLoading } = useQuery({
     queryKey: ["chatDetails", chatId],
     queryFn: () => fetchChatDetails(chatId),
@@ -63,47 +85,47 @@ const Chat = ({ chatId, user }) => {
     staleTime: 1000 * 60 * 5,
   });
 
-  // 2. Fetch Messages
+  // Always fetch fresh messages from backend when mounting/switching chats
   const { data: messagesData, isLoading: isMessagesLoading } = useQuery({
     queryKey: ["messages", chatId, page],
     queryFn: () => fetchMessages(chatId, page),
     enabled: !!chatId,
-    staleTime: 1000 * 60 * 5,
+    staleTime: 0,
+    refetchOnMount: "always",
   });
 
   const messages = messagesData?.messages || [];
+
+  const memberIds = useMemo(() => {
+    const rawMembers = chatDetailsData?.chat?.members || [];
+    return rawMembers.map((m) => (typeof m === "object" ? m._id || m.id : m));
+  }, [chatDetailsData]);
 
   const handleFileOpen = (e) => {
     dispatch(setIsFileMenu(true));
     setFileMenuAnchor(e.currentTarget);
   };
 
-  // 3. Optimistic Submit Handler (Renders message instantly on Enter/Send)
   const submitHandler = (e) => {
     e.preventDefault();
     if (!message.trim()) return;
 
     const messageText = message;
-    setMessage(""); // Instant input clear for UX
-
-    const rawMembers = chatDetailsData?.chat?.members || [];
-    const memberIds = rawMembers.map((m) =>
-      typeof m === "object" ? m._id || m.id : m,
-    );
+    setMessage("");
 
     const tempId = `temp-${Date.now()}`;
     const optimisticMessage = {
       _id: tempId,
       content: messageText,
       sender: {
-        _id: user?._id || user?.id,
+        _id: currentUserId,
         name: user?.name,
       },
       chat: chatId,
       createdAt: new Date().toISOString(),
+      status: "sent",
     };
 
-    // Update active TanStack query cache immediately
     queryClient.setQueryData(["messages", chatId, page], (oldData) => {
       if (!oldData) return { messages: [optimisticMessage] };
       return {
@@ -112,7 +134,6 @@ const Chat = ({ chatId, user }) => {
       };
     });
 
-    // Send payload over socket
     socket.emit(NEW_MESSAGE, {
       chatId,
       members: memberIds,
@@ -120,7 +141,41 @@ const Chat = ({ chatId, user }) => {
     });
   };
 
-  // 4. Real-time Socket Event Listener with Type Safety & Deduplication
+  // Automatically mark messages as read when viewing the chat tab
+  useEffect(() => {
+    if (!chatId || !messages.length || !memberIds.length || !currentUserId)
+      return;
+
+    const markUnreadAsRead = () => {
+      if (document.visibilityState !== "visible") return;
+
+      const unreadMessages = messages.filter((msg) => {
+        const senderId = getSenderId(msg.sender);
+        return (
+          String(senderId) !== String(currentUserId) && msg.status !== "read"
+        );
+      });
+
+      unreadMessages.forEach((msg) => {
+        socket.emit(MESSAGE_READ, {
+          messageId: msg._id,
+          chatId,
+          members: memberIds,
+        });
+      });
+    };
+
+    markUnreadAsRead();
+
+    window.addEventListener("focus", markUnreadAsRead);
+    document.addEventListener("visibilitychange", markUnreadAsRead);
+
+    return () => {
+      window.removeEventListener("focus", markUnreadAsRead);
+      document.removeEventListener("visibilitychange", markUnreadAsRead);
+    };
+  }, [messages, socket, chatId, currentUserId, memberIds]);
+
   const newMessageHandler = useCallback(
     (data) => {
       if (String(data.chatId) !== String(chatId)) return;
@@ -130,7 +185,6 @@ const Chat = ({ chatId, user }) => {
 
         const currentList = oldData.messages || [];
 
-        // Deduplicate against temp message or identical IDs
         const filteredList = currentList.filter((m) => {
           if (typeof m._id === "string" && m._id.startsWith("temp-")) {
             return m.content !== data.message.content;
@@ -143,12 +197,50 @@ const Chat = ({ chatId, user }) => {
           messages: [...filteredList, data.message],
         };
       });
+
+      const senderId = getSenderId(data.message.sender);
+      const isSender = String(senderId) === String(currentUserId);
+
+      if (!isSender) {
+        if (document.visibilityState === "visible") {
+          socket.emit(MESSAGE_READ, {
+            messageId: data.message._id,
+            chatId,
+            members: memberIds,
+          });
+        } else {
+          socket.emit(MESSAGE_DELIVERED, {
+            messageId: data.message._id,
+            chatId,
+            members: memberIds,
+          });
+        }
+      }
+    },
+    [chatId, page, queryClient, socket, currentUserId, memberIds],
+  );
+
+  const messageStatusHandler = useCallback(
+    ({ messageId, status }) => {
+      queryClient.setQueryData(["messages", chatId, page], (oldData) => {
+        if (!oldData || !oldData.messages) return oldData;
+
+        const updatedMessages = oldData.messages.map((msg) =>
+          msg._id === messageId ? { ...msg, status } : msg,
+        );
+
+        return { ...oldData, messages: updatedMessages };
+      });
     },
     [chatId, page, queryClient],
   );
 
   const eventHandlers = {
     [NEW_MESSAGE]: newMessageHandler,
+    [MESSAGE_DELIVERED]: (data) =>
+      messageStatusHandler({ messageId: data.messageId, status: "delivered" }),
+    [MESSAGE_READ]: (data) =>
+      messageStatusHandler({ messageId: data.messageId, status: "read" }),
   };
 
   useSocketEvents(socket, eventHandlers);

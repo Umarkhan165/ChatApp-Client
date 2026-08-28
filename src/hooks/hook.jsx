@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import toast from "react-hot-toast";
 
 const useErrors = (errors = []) => {
@@ -52,18 +52,43 @@ const useAsyncMutation = (mutatationHook) => {
   return [executeMutation, isLoading, data];
 };
 
+// FIXED: previously this effect depended on `[socket, handlers]`, and every
+// caller (Chat.jsx, AppLayout.jsx) passed a brand-new `{ event: fn }` object
+// literal on every render. That made this effect tear down and re-attach
+// every socket listener on every single render (including every keystroke).
+//
+// Now the handlers are kept in a ref that's always current, and the actual
+// socket.on/socket.off subscription only re-runs when `socket` changes or
+// the *set of event names* changes - not on every render. Callers no longer
+// need to memoize the handlers object themselves.
 const useSocketEvents = (socket, handlers) => {
+  const handlersRef = useRef(handlers);
+
   useEffect(() => {
-    Object.entries(handlers).forEach(([event, handler]) => {
-      socket.on(event, handler);
+    handlersRef.current = handlers;
+  });
+
+  const eventNames = Object.keys(handlers);
+  const eventNamesKey = eventNames.join(",");
+
+  useEffect(() => {
+    if (!socket) return;
+
+    const boundListeners = {};
+
+    eventNames.forEach((event) => {
+      const listener = (...args) => handlersRef.current[event]?.(...args);
+      boundListeners[event] = listener;
+      socket.on(event, listener);
     });
 
     return () => {
-      Object.entries(handlers).forEach(([event, handler]) => {
-        socket.off(event, handler);
+      eventNames.forEach((event) => {
+        socket.off(event, boundListeners[event]);
       });
     };
-  }, [socket, handlers]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [socket, eventNamesKey]);
 };
 
 export { useErrors, useAsyncMutation, useSocketEvents };
