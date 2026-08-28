@@ -1,0 +1,5610 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+assets/
+  hero.png
+  notes.txt
+  react.svg
+  vite.svg
+components/
+  auth/
+    ProtectRoute.jsx
+  dialogs/
+    AddMemberDialog.jsx
+    ConfirmDeleteDialog.jsx
+    DeleteChatMenu.jsx
+    FileMenu.jsx
+  layout/
+    AdminLayout.jsx
+    AppLayout.jsx
+    Header.jsx
+    Loaders.jsx
+  shared/
+    AvatarCard.jsx
+    ChatItem.jsx
+    MessageComponent.jsx
+    RenderAttachment.jsx
+    Table.jsx
+    Title.jsx
+    UserItem.jsx
+  specific/
+    Charts.jsx
+    ChatList.jsx
+    NewGroup.jsx
+    Notifications.jsx
+    Profile.jsx
+    Search.jsx
+  styles/
+    StyledComponents.jsx
+constants/
+  color.js
+  config.js
+  events.js
+  sampleData.js
+hooks/
+  hook.jsx
+lib/
+  features.js
+pages/
+  admin/
+    AdminLogin.jsx
+    ChatManagement.jsx
+    Dashboard.jsx
+    MessageManagement.jsx
+    UserManagement.jsx
+  Chat.jsx
+  Groups.jsx
+  Home.jsx
+  Loading.jsx
+  Login.jsx
+  NotFound.jsx
+redux/
+  api/
+    api.js
+  reducers/
+    auth.js
+    chat.js
+    misc.js
+  thunks/
+    admin.js
+  store.js
+utils/
+  validator.js
+App.jsx
+main.jsx
+socket.jsx
+theme.js
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="assets/notes.txt">
+
+</file>
+
+<file path="assets/react.svg">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--logos" width="35.93" height="32" preserveAspectRatio="xMidYMid meet" viewBox="0 0 256 228"><path fill="#00D8FF" d="M210.483 73.824a171.49 171.49 0 0 0-8.24-2.597c.465-1.9.893-3.777 1.273-5.621c6.238-30.281 2.16-54.676-11.769-62.708c-13.355-7.7-35.196.329-57.254 19.526a171.23 171.23 0 0 0-6.375 5.848a155.866 155.866 0 0 0-4.241-3.917C100.759 3.829 77.587-4.822 63.673 3.233C50.33 10.957 46.379 33.89 51.995 62.588a170.974 170.974 0 0 0 1.892 8.48c-3.28.932-6.445 1.924-9.474 2.98C17.309 83.498 0 98.307 0 113.668c0 15.865 18.582 31.778 46.812 41.427a145.52 145.52 0 0 0 6.921 2.165a167.467 167.467 0 0 0-2.01 9.138c-5.354 28.2-1.173 50.591 12.134 58.266c13.744 7.926 36.812-.22 59.273-19.855a145.567 145.567 0 0 0 5.342-4.923a168.064 168.064 0 0 0 6.92 6.314c21.758 18.722 43.246 26.282 56.54 18.586c13.731-7.949 18.194-32.003 12.4-61.268a145.016 145.016 0 0 0-1.535-6.842c1.62-.48 3.21-.974 4.76-1.488c29.348-9.723 48.443-25.443 48.443-41.52c0-15.417-17.868-30.326-45.517-39.844Zm-6.365 70.984c-1.4.463-2.836.91-4.3 1.345c-3.24-10.257-7.612-21.163-12.963-32.432c5.106-11 9.31-21.767 12.459-31.957c2.619.758 5.16 1.557 7.61 2.4c23.69 8.156 38.14 20.213 38.14 29.504c0 9.896-15.606 22.743-40.946 31.14Zm-10.514 20.834c2.562 12.94 2.927 24.64 1.23 33.787c-1.524 8.219-4.59 13.698-8.382 15.893c-8.067 4.67-25.32-1.4-43.927-17.412a156.726 156.726 0 0 1-6.437-5.87c7.214-7.889 14.423-17.06 21.459-27.246c12.376-1.098 24.068-2.894 34.671-5.345a134.17 134.17 0 0 1 1.386 6.193ZM87.276 214.515c-7.882 2.783-14.16 2.863-17.955.675c-8.075-4.657-11.432-22.636-6.853-46.752a156.923 156.923 0 0 1 1.869-8.499c10.486 2.32 22.093 3.988 34.498 4.994c7.084 9.967 14.501 19.128 21.976 27.15a134.668 134.668 0 0 1-4.877 4.492c-9.933 8.682-19.886 14.842-28.658 17.94ZM50.35 144.747c-12.483-4.267-22.792-9.812-29.858-15.863c-6.35-5.437-9.555-10.836-9.555-15.216c0-9.322 13.897-21.212 37.076-29.293c2.813-.98 5.757-1.905 8.812-2.773c3.204 10.42 7.406 21.315 12.477 32.332c-5.137 11.18-9.399 22.249-12.634 32.792a134.718 134.718 0 0 1-6.318-1.979Zm12.378-84.26c-4.811-24.587-1.616-43.134 6.425-47.789c8.564-4.958 27.502 2.111 47.463 19.835a144.318 144.318 0 0 1 3.841 3.545c-7.438 7.987-14.787 17.08-21.808 26.988c-12.04 1.116-23.565 2.908-34.161 5.309a160.342 160.342 0 0 1-1.76-7.887Zm110.427 27.268a347.8 347.8 0 0 0-7.785-12.803c8.168 1.033 15.994 2.404 23.343 4.08c-2.206 7.072-4.956 14.465-8.193 22.045a381.151 381.151 0 0 0-7.365-13.322Zm-45.032-43.861c5.044 5.465 10.096 11.566 15.065 18.186a322.04 322.04 0 0 0-30.257-.006c4.974-6.559 10.069-12.652 15.192-18.18ZM82.802 87.83a323.167 323.167 0 0 0-7.227 13.238c-3.184-7.553-5.909-14.98-8.134-22.152c7.304-1.634 15.093-2.97 23.209-3.984a321.524 321.524 0 0 0-7.848 12.897Zm8.081 65.352c-8.385-.936-16.291-2.203-23.593-3.793c2.26-7.3 5.045-14.885 8.298-22.6a321.187 321.187 0 0 0 7.257 13.246c2.594 4.48 5.28 8.868 8.038 13.147Zm37.542 31.03c-5.184-5.592-10.354-11.779-15.403-18.433c4.902.192 9.899.29 14.978.29c5.218 0 10.376-.117 15.453-.343c-4.985 6.774-10.018 12.97-15.028 18.486Zm52.198-57.817c3.422 7.8 6.306 15.345 8.596 22.52c-7.422 1.694-15.436 3.058-23.88 4.071a382.417 382.417 0 0 0 7.859-13.026a347.403 347.403 0 0 0 7.425-13.565Zm-16.898 8.101a358.557 358.557 0 0 1-12.281 19.815a329.4 329.4 0 0 1-23.444.823c-7.967 0-15.716-.248-23.178-.732a310.202 310.202 0 0 1-12.513-19.846h.001a307.41 307.41 0 0 1-10.923-20.627a310.278 310.278 0 0 1 10.89-20.637l-.001.001a307.318 307.318 0 0 1 12.413-19.761c7.613-.576 15.42-.876 23.31-.876H128c7.926 0 15.743.303 23.354.883a329.357 329.357 0 0 1 12.335 19.695a358.489 358.489 0 0 1 11.036 20.54a329.472 329.472 0 0 1-11 20.722Zm22.56-122.124c8.572 4.944 11.906 24.881 6.52 51.026c-.344 1.668-.73 3.367-1.15 5.09c-10.622-2.452-22.155-4.275-34.23-5.408c-7.034-10.017-14.323-19.124-21.64-27.008a160.789 160.789 0 0 1 5.888-5.4c18.9-16.447 36.564-22.941 44.612-18.3ZM128 90.808c12.625 0 22.86 10.235 22.86 22.86s-10.235 22.86-22.86 22.86s-22.86-10.235-22.86-22.86s10.235-22.86 22.86-22.86Z"></path></svg>
+</file>
+
+<file path="assets/vite.svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="47" fill="none" aria-labelledby="vite-logo-title" viewBox="0 0 77 47"><title id="vite-logo-title">Vite</title><style>.parenthesis{fill:#000}@media (prefers-color-scheme:dark){.parenthesis{fill:#fff}}</style><path fill="#9135ff" d="M40.151 45.71c-.663.844-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.493c-.92 0-1.457-1.04-.92-1.788l7.479-10.471c1.07-1.498 0-3.578-1.842-3.578H15.443c-.92 0-1.456-1.04-.92-1.788l9.696-13.576c.213-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.472c-1.07 1.497 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.087.89 1.83L40.153 45.712z"/><mask id="a" width="48" height="47" x="14" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M40.047 45.71c-.663.843-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.389c-.92 0-1.457-1.04-.92-1.788l7.479-10.472c1.07-1.497 0-3.578-1.842-3.578H15.34c-.92 0-1.456-1.04-.92-1.788l9.696-13.575c.213-.297.556-.474.92-.474H53.93c.92 0 1.456 1.04.92 1.788L47.37 13.03c-1.07 1.498 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.088.89 1.831L40.049 45.712z"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#eee6ff" rx="5.508" ry="14.704" transform="rotate(269.814 20.96 11.29)scale(-1 1)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#eee6ff" rx="10.399" ry="29.851" transform="rotate(89.814 -16.902 -8.275)scale(1 -1)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#8900ff" rx="5.508" ry="30.487" transform="rotate(89.814 -19.197 -7.127)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.928 4.177)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.738 5.52)scale(1 -1)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#eee6ff" rx="14.072" ry="22.078" transform="rotate(93.35 31.245 55.578)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx="14.592" cy="9.743" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(39.51 14.592 9.743)"/></g><g filter="url(#k)"><ellipse cx="61.728" cy="-5.321" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 61.728 -5.32)"/></g><g filter="url(#l)"><ellipse cx="55.618" cy="7.104" fill="#00c2ff" rx="5.971" ry="9.665" transform="rotate(37.892 55.618 7.104)"/></g><g filter="url(#m)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#n)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#o)"><ellipse cx="49.857" cy="30.678" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 49.857 30.678)"/></g><g filter="url(#p)"><ellipse cx="52.623" cy="33.171" fill="#00c2ff" rx="5.971" ry="15.297" transform="rotate(37.892 52.623 33.17)"/></g></g><path d="M6.919 0c-9.198 13.166-9.252 33.575 0 46.789h6.215c-9.25-13.214-9.196-33.623 0-46.789zm62.424 0h-6.215c9.198 13.166 9.252 33.575 0 46.789h6.215c9.25-13.214 9.196-33.623 0-46.789" class="parenthesis"/><defs><filter id="b" width="60.045" height="41.654" x="-5.564" y="16.92" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-40.407" y="-6.762" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-35.435" y="2.801" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-30.84" y="20.8" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-29.307" y="21.949" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="29.961" y="-17.13" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-13.43" y="-22.082" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="34.321" y="-37.644" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="38.847" y="-10.552" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="22.45" y="-1.645" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="32.919" y="11.36" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter></defs></svg>
+</file>
+
+<file path="components/auth/ProtectRoute.jsx">
+import React from "react";
+import { Navigate, Outlet } from "react-router-dom";
+// let user = true;
+
+const ProtectRoute = ({ children, user, redirect = "/login" }) => {
+  if (!user) return <Navigate to={redirect} />;
+
+  return children ? children : <Outlet />;
+};
+
+export default ProtectRoute;
+</file>
+
+<file path="components/dialogs/AddMemberDialog.jsx">
+import {
+  Button,
+  Dialog,
+  DialogTitle,
+  Skeleton,
+  Stack,
+  Typography,
+} from "@mui/material";
+import React, { useState } from "react";
+import { sampleUsers } from "../../constants/sampleData";
+import UserItem from "../shared/UserItem";
+import {
+  useAddGroupMembersMutation,
+  useAvailableFriendsQuery,
+} from "../../redux/api/api";
+import { useAsyncMutation, useErrors } from "../../hooks/hook";
+import { useDispatch, useSelector } from "react-redux";
+import { setIsAddMember } from "../../redux/reducers/misc";
+const AddMemberDialog = ({ chatId }) => {
+  const dispatch = useDispatch();
+
+  const { isAddMember } = useSelector((state) => state.misc);
+
+  const { isLoading, data, isError, error } = useAvailableFriendsQuery(chatId);
+
+  const [addMembers, isLoadingAddMembers] = useAsyncMutation(
+    useAddGroupMembersMutation
+  );
+
+  const [selectedMembers, setSelectedMembers] = useState([]);
+
+  const selectMemberHandler = (id) => {
+    setSelectedMembers((prev) =>
+      prev.includes(id)
+        ? prev.filter((currElement) => currElement !== id)
+        : [...prev, id]
+    );
+  };
+
+  const closeHandler = () => {
+    dispatch(setIsAddMember(false));
+  };
+  const addMemberSubmitHandler = () => {
+    addMembers("Adding Members...", { members: selectedMembers, chatId });
+    closeHandler();
+  };
+
+  useErrors([{ isError, error }]);
+  return (
+    <Dialog open={isAddMember} onClose={closeHandler}>
+      <Stack p={"2rem"} width={"20rem"} spacing={"2rem"}>
+        <DialogTitle textAlign={"center"}>Add Member</DialogTitle>
+
+        <Stack spacing={"1rem"}>
+          {isLoading ? (
+            <Skeleton />
+          ) : data?.friends?.length > 0 ? (
+            data?.friends?.map((i) => (
+              <UserItem
+                key={i._id}
+                user={i}
+                handler={selectMemberHandler}
+                isAdded={selectedMembers.includes(i._id)}
+              />
+            ))
+          ) : (
+            <Typography textAlign={"center"}>No Friends</Typography>
+          )}
+        </Stack>
+
+        <Stack
+          direction={"row"}
+          alignItems={"center"}
+          justifyContent={"space-evenly"}
+        >
+          <Button color="error" onClick={closeHandler}>
+            Cancel
+          </Button>
+          <Button
+            onClick={addMemberSubmitHandler}
+            variant="contained"
+            disabled={isLoadingAddMembers}
+          >
+            Submit Changes
+          </Button>
+        </Stack>
+      </Stack>
+    </Dialog>
+  );
+};
+
+export default AddMemberDialog;
+</file>
+
+<file path="components/dialogs/ConfirmDeleteDialog.jsx">
+import {
+  Button,
+  Dialog,
+  DialogActions,
+  DialogContent,
+  DialogContentText,
+  DialogTitle,
+} from "@mui/material";
+import React from "react";
+
+const ConfirmDeleteDialog = ({ open, handleClose, deleteHandler }) => {
+  return (
+    <Dialog open={open} onClose={handleClose}>
+      <DialogTitle>Confirm Delete</DialogTitle>
+      <DialogContent>
+        <DialogContentText>
+          Are you sure you want to delete this group?
+        </DialogContentText>
+      </DialogContent>
+      <DialogActions>
+        <Button onClick={handleClose}>No</Button>
+        <Button onClick={deleteHandler} color="error">
+          Yes
+        </Button>
+      </DialogActions>
+    </Dialog>
+  );
+};
+
+export default ConfirmDeleteDialog;
+</file>
+
+<file path="components/dialogs/DeleteChatMenu.jsx">
+import { Menu, Stack, Typography } from "@mui/material";
+import React, { useEffect } from "react";
+import { useSelector } from "react-redux";
+import { setIsDeleteMenu } from "../../redux/reducers/misc";
+import {
+  Delete as DeleteIcon,
+  ExitToApp as ExitToAppIcon,
+} from "@mui/icons-material";
+import { useNavigate } from "react-router-dom";
+import { useAsyncMutation } from "../../hooks/hook";
+import {
+  useDeleteChatMutation,
+  useLeaveGroupMutation,
+} from "../../redux/api/api";
+
+const DeleteChatMenu = ({ dispatch, deleteMenuAnchor }) => {
+  const navigate = useNavigate();
+
+  const { isDeleteMenu, selectedDeleteChat } = useSelector(
+    (state) => state.misc
+  );
+
+  const [deleteChat, _, deleteChatData] = useAsyncMutation(
+    useDeleteChatMutation
+  );
+
+  const [leaveGroup, __, leaveGroupData] = useAsyncMutation(
+    useLeaveGroupMutation
+  );
+
+  const isGroup = selectedDeleteChat.groupChat;
+
+  const closeHandler = () => {
+    dispatch(setIsDeleteMenu(false));
+    deleteMenuAnchor.current = null;
+  };
+
+  const leaveGroupHandler = () => {
+    closeHandler();
+    leaveGroup("Leaving Group...", selectedDeleteChat.chatId);
+  };
+
+  const deleteChatHandler = () => {
+    closeHandler();
+    deleteChat("Deleting Chat...", selectedDeleteChat.chatId);
+  };
+
+  useEffect(() => {
+    if (deleteChatData || leaveGroupData) navigate("/");
+  }, [deleteChatData, leaveGroupData]);
+
+  return (
+    <Menu
+      open={isDeleteMenu}
+      onClose={closeHandler}
+      anchorEl={deleteMenuAnchor.current}
+      anchorOrigin={{
+        vertical: "bottom",
+        horizontal: "right",
+      }}
+      transformOrigin={{
+        vertical: "center",
+        horizontal: "center",
+      }}
+    >
+      <Stack
+        sx={{
+          width: "10rem",
+          padding: "0.5rem",
+          cursor: "pointer",
+        }}
+        direction={"row"}
+        alignItems={"center"}
+        spacing={"0.5rem"}
+        onClick={isGroup ? leaveGroupHandler : deleteChatHandler}
+      >
+        {isGroup ? (
+          <>
+            <ExitToAppIcon />
+            <Typography>Leave Group</Typography>
+          </>
+        ) : (
+          <>
+            <DeleteIcon />
+            <Typography>Delete Chat</Typography>
+          </>
+        )}
+      </Stack>
+    </Menu>
+  );
+};
+
+export default DeleteChatMenu;
+</file>
+
+<file path="components/dialogs/FileMenu.jsx">
+import { ListItemText, Menu, MenuItem } from "@mui/material";
+import React, { useRef } from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { setIsFileMenu, setUploadingLoader } from "../../redux/reducers/misc";
+import {
+  AudioFile as AudioFileIcon,
+  Image as ImageIcon,
+  UploadFile as UploadFileIcon,
+  VideoFile as VideoFileIcon,
+} from "@mui/icons-material";
+import toast from "react-hot-toast";
+import { useSendAttachmentsMutation } from "../../redux/api/api";
+
+const FileMenu = ({ anchorE1, chatId }) => {
+  const { isFileMenu } = useSelector((state) => state.misc);
+  const dispatch = useDispatch();
+
+  const imageRef = useRef(null);
+  const audioRef = useRef(null);
+  const videoRef = useRef(null);
+  const fileRef = useRef(null);
+
+  const [sendAttachments] = useSendAttachmentsMutation();
+
+  const closeFileMenu = () => dispatch(setIsFileMenu(false));
+
+  const selectImage = () => imageRef.current?.click();
+  const selectAudio = () => audioRef.current?.click();
+  const selectVideo = () => videoRef.current?.click();
+  const selectFile = () => fileRef.current?.click();
+
+  const fileChangeHandler = async (e, key) => {
+    const files = Array.from(e.target.files);
+    if (files.length <= 0) return;
+    if (files.length > 5)
+      return toast.error(`You can only send 5 ${key} at a time`);
+
+    dispatch(setUploadingLoader(true));
+    const toastId = toast.loading(`Sending ${key}...`);
+    closeFileMenu();
+
+    try {
+      const myForm = new FormData();
+      myForm.append("chatId", chatId);
+      files.forEach((file) => myForm.append("files", file));
+
+      const res = await sendAttachments(myForm);
+
+      if (res.data) toast.success(`${key} sent successfully`, { id: toastId });
+      else toast.error(`Failed to send ${key}`, { id: toastId });
+    } catch (error) {
+      toast.error(error?.message || "Something went wrong", { id: toastId });
+    } finally {
+      dispatch(setUploadingLoader(false));
+    }
+  };
+
+  return (
+    <Menu
+      anchorEl={anchorE1}
+      open={isFileMenu}
+      onClose={closeFileMenu}
+      PaperProps={{
+        sx: {
+          width: "12rem",
+          borderRadius: "14px",
+          boxShadow: "0 10px 25px rgba(0,0,0,0.12)",
+          mt: 1,
+        },
+      }}
+    >
+      <MenuItem onClick={selectImage} sx={{ py: 1.2, gap: "0.8rem" }}>
+        <ImageIcon sx={{ color: "#4F46E5" }} />
+        <ListItemText
+          primary="Image"
+          disableTypography
+          sx={{ fontWeight: 600, fontSize: "0.9rem" }}
+        />
+        <input
+          type="file"
+          multiple
+          accept="image/png, image/jpeg, image/gif"
+          style={{ display: "none" }}
+          onChange={(e) => fileChangeHandler(e, "Images")}
+          ref={imageRef}
+        />
+      </MenuItem>
+
+      <MenuItem onClick={selectAudio} sx={{ py: 1.2, gap: "0.8rem" }}>
+        <AudioFileIcon sx={{ color: "#EC4899" }} />
+        <ListItemText
+          primary="Audio"
+          disableTypography
+          sx={{ fontWeight: 600, fontSize: "0.9rem" }}
+        />
+        <input
+          type="file"
+          multiple
+          accept="audio/mpeg, audio/wav"
+          style={{ display: "none" }}
+          onChange={(e) => fileChangeHandler(e, "Audios")}
+          ref={audioRef}
+        />
+      </MenuItem>
+
+      <MenuItem onClick={selectVideo} sx={{ py: 1.2, gap: "0.8rem" }}>
+        <VideoFileIcon sx={{ color: "#10B981" }} />
+        <ListItemText
+          primary="Video"
+          disableTypography
+          sx={{ fontWeight: 600, fontSize: "0.9rem" }}
+        />
+        <input
+          type="file"
+          multiple
+          accept="video/mp4, video/webm, video/ogg"
+          style={{ display: "none" }}
+          onChange={(e) => fileChangeHandler(e, "Videos")}
+          ref={videoRef}
+        />
+      </MenuItem>
+
+      <MenuItem onClick={selectFile} sx={{ py: 1.2, gap: "0.8rem" }}>
+        <UploadFileIcon sx={{ color: "#F59E0B" }} />
+        <ListItemText
+          primary="File"
+          disableTypography
+          sx={{ fontWeight: 600, fontSize: "0.9rem" }}
+        />
+        <input
+          type="file"
+          multiple
+          accept="*"
+          style={{ display: "none" }}
+          onChange={(e) => fileChangeHandler(e, "Files")}
+          ref={fileRef}
+        />
+      </MenuItem>
+    </Menu>
+  );
+};
+
+export default FileMenu;
+</file>
+
+<file path="components/layout/AdminLayout.jsx">
+import {
+  Close as CloseIcon,
+  Dashboard as DashboardIcon,
+  ExitToApp as ExitToAppIcon,
+  Groups as GroupsIcon,
+  ManageAccounts as ManageAccountsIcon,
+  Menu as MenuIcon,
+  Message as MessageIcon,
+} from "@mui/icons-material";
+import {
+  Box,
+  Drawer,
+  Grid,
+  IconButton,
+  Stack,
+  Typography,
+  styled,
+} from "@mui/material";
+import React, { useEffect, useState } from "react";
+import { Link as LinkComponent, Navigate, useLocation } from "react-router-dom";
+import { grayColor, matBlack } from "../../constants/color";
+import { useDispatch, useSelector } from "react-redux";
+import { adminLogout, getAdmin } from "../../redux/thunks/admin";
+import { LayoutLoader } from "./Loaders";
+
+const Link = styled(LinkComponent)`
+  text-decoration: none;
+  border-radius: 2rem;
+  padding: 1rem 2rem;
+  color: black;
+  &:hover {
+    color: rgba(0, 0, 0, 0.54);
+  }
+`;
+
+const adminTabs = [
+  {
+    name: "Dashboard",
+    path: "/admin/dashboard",
+    icon: <DashboardIcon />,
+  },
+  {
+    name: "Users",
+    path: "/admin/users",
+    icon: <ManageAccountsIcon />,
+  },
+  {
+    name: "Chats",
+    path: "/admin/chats",
+    icon: <GroupsIcon />,
+  },
+  {
+    name: "Messages",
+    path: "/admin/messages",
+    icon: <MessageIcon />,
+  },
+];
+
+const Sidebar = ({ w = "100%" }) => {
+  const location = useLocation();
+  const dispatch = useDispatch();
+
+  const logoutHandler = () => {
+    dispatch(adminLogout());
+  };
+
+  return (
+    <Box
+      sx={{
+        width: w,
+        height: "100%",
+        minHeight: "100vh",
+        background: "linear-gradient(180deg, #0F172A 0%, #1E293B 100%)",
+        color: "#FFFFFF",
+        p: "2.5rem 1.5rem",
+        boxShadow: "4px 0 20px rgba(0, 0, 0, 0.05)",
+      }}
+    >
+      <Stack spacing={4}>
+        <Stack direction="row" alignItems="center" spacing={1.5} px={1}>
+          <Box
+            sx={{
+              bgcolor: "rgba(99, 102, 241, 0.2)",
+              borderRadius: "10px",
+              p: 0.8,
+              display: "flex",
+              alignItems: "center",
+            }}
+          >
+            <DashboardIcon sx={{ color: "#818CF8", fontSize: "1.5rem" }} />
+          </Box>
+          <Typography variant="h6" fontWeight={800} letterSpacing="-0.02em">
+            Admin Panel
+          </Typography>
+        </Stack>
+
+        <Stack spacing={1}>
+          {adminTabs.map((tab) => {
+            const isActive = location.pathname === tab.path;
+            return (
+              <Link
+                key={tab.path}
+                to={tab.path}
+                sx={{
+                  textDecoration: "none",
+                  borderRadius: "12px",
+                  padding: "0.85rem 1.2rem",
+                  color: isActive ? "#FFFFFF" : "#94A3B8",
+                  background: isActive
+                    ? "linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%)"
+                    : "transparent",
+                  boxShadow: isActive ? "0 4px 14px rgba(79, 70, 229, 0.3)" : "none",
+                  transition: "all 0.2s ease-in-out",
+                  "&:hover": {
+                    color: "#FFFFFF",
+                    background: isActive
+                      ? "linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%)"
+                      : "rgba(255, 255, 255, 0.06)",
+                    transform: "translateX(2px)",
+                  },
+                }}
+              >
+                <Stack direction={"row"} alignItems={"center"} spacing={1.5}>
+                  {React.cloneElement(tab.icon, {
+                    sx: { color: isActive ? "#FFFFFF" : "#94A3B8", fontSize: "1.3rem" },
+                  })}
+                  <Typography fontWeight={isActive ? 700 : 600} fontSize="0.95rem">
+                    {tab.name}
+                  </Typography>
+                </Stack>
+              </Link>
+            );
+          })}
+
+          <Box
+            onClick={logoutHandler}
+            sx={{
+              cursor: "pointer",
+              borderRadius: "12px",
+              padding: "0.85rem 1.2rem",
+              color: "#EF4444",
+              transition: "all 0.2s ease-in-out",
+              mt: 2,
+              "&:hover": {
+                background: "rgba(239, 68, 68, 0.1)",
+              },
+            }}
+          >
+            <Stack direction={"row"} alignItems={"center"} spacing={1.5}>
+              <ExitToAppIcon sx={{ fontSize: "1.3rem" }} />
+              <Typography fontWeight={600} fontSize="0.95rem">
+                Logout
+              </Typography>
+            </Stack>
+          </Box>
+        </Stack>
+      </Stack>
+    </Box>
+  );
+};
+
+const AdminLayout = ({ children }) => {
+  const dispatch = useDispatch();
+  const { isAdmin, adminLoader } = useSelector((state) => state.auth);
+
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    dispatch(getAdmin());
+  }, [dispatch]);
+
+  const handleMobile = () => setIsMobile(!isMobile);
+
+  const handleClose = () => setIsMobile(false);
+
+  if (adminLoader) return <LayoutLoader />;
+
+  if (!isAdmin) return <Navigate to="/admin" />;
+
+  return (
+    <Box
+      sx={{
+        display: "grid",
+        gridTemplateColumns: { xs: "1fr", md: "3fr 9fr", lg: "2.5fr 9.5fr" },
+        minHeight: "100vh",
+      }}
+    >
+      <Box
+        sx={{
+          display: { xs: "block", md: "none" },
+          position: "fixed",
+          right: "1rem",
+          top: "1rem",
+          zIndex: 10,
+        }}
+      >
+        <IconButton onClick={handleMobile}>
+          {isMobile ? <CloseIcon /> : <MenuIcon />}
+        </IconButton>
+      </Box>
+
+      <Box sx={{ display: { xs: "none", md: "block" } }}>
+        <Sidebar />
+      </Box>
+
+      <Box
+        sx={{
+          bgcolor: grayColor,
+          minHeight: "100vh",
+          overflowY: "auto",
+        }}
+      >
+        {children}
+      </Box>
+
+      <Drawer open={isMobile} onClose={handleClose}>
+        <Sidebar w="50vw" />
+      </Drawer>
+    </Box>
+  );
+};
+
+export default AdminLayout;
+</file>
+
+<file path="components/layout/AppLayout.jsx">
+import { Box, Drawer, Skeleton } from "@mui/material";
+import React, { useCallback, useEffect, useRef, useState } from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { useNavigate, useParams } from "react-router-dom";
+import {
+  NEW_MESSAGE_ALERT,
+  NEW_REQUEST,
+  ONLINE_USERS,
+  REFETCH_CHATS,
+} from "../../constants/events";
+import { useErrors, useSocketEvents } from "../../hooks/hook";
+import { getOrSaveFromStorage } from "../../lib/features";
+import { useMyChatsQuery } from "../../redux/api/api";
+import {
+  incrementNotification,
+  setNewMessagesAlert,
+} from "../../redux/reducers/chat";
+import {
+  setIsDeleteMenu,
+  setIsMobile,
+  setSelectedDeleteChat,
+} from "../../redux/reducers/misc";
+import { getSocket } from "../../socket";
+import DeleteChatMenu from "../dialogs/DeleteChatMenu";
+import Title from "../shared/Title";
+import ChatList from "../specific/ChatList";
+import Profile from "../specific/Profile";
+import Header from "./Header";
+
+const AppLayout = () => (WrappedComponent) => {
+  return (props) => {
+    const params = useParams();
+    const navigate = useNavigate();
+    const dispatch = useDispatch();
+    const socket = getSocket();
+
+    const chatId = params.chatId;
+    const deleteMenuAnchor = useRef(null);
+
+    const [onlineUsers, setOnlineUsers] = useState([]);
+
+    const { isMobile } = useSelector((state) => state.misc);
+    const { user } = useSelector((state) => state.auth);
+    const { newMessagesAlert } = useSelector((state) => state.chat);
+
+    const { isLoading, data, isError, error, refetch } = useMyChatsQuery("");
+
+    useErrors([{ isError, error }]);
+
+    useEffect(() => {
+      getOrSaveFromStorage({ key: NEW_MESSAGE_ALERT, value: newMessagesAlert });
+    }, [newMessagesAlert]);
+
+    const handleDeleteChat = (e, chatId, groupChat) => {
+      dispatch(setIsDeleteMenu(true));
+      dispatch(setSelectedDeleteChat({ chatId, groupChat }));
+      deleteMenuAnchor.current = e.currentTarget;
+    };
+
+    const handleMobileClose = () => dispatch(setIsMobile(false));
+
+    const newMessageAlertListener = useCallback(
+      (data) => {
+        if (data.chatId === chatId) return;
+        dispatch(setNewMessagesAlert(data));
+      },
+      [chatId],
+    );
+
+    const newRequestListener = useCallback(() => {
+      dispatch(incrementNotification());
+    }, [dispatch]);
+
+    const refetchListener = useCallback(() => {
+      refetch();
+    }, [refetch]);
+
+    const onlineUsersListener = useCallback((data) => {
+      setOnlineUsers(data);
+    }, []);
+
+    const eventHandlers = {
+      [NEW_MESSAGE_ALERT]: newMessageAlertListener,
+      [NEW_REQUEST]: newRequestListener,
+      [REFETCH_CHATS]: refetchListener,
+      [ONLINE_USERS]: onlineUsersListener,
+    };
+
+    useSocketEvents(socket, eventHandlers);
+
+    return (
+      <Box
+        sx={{
+          height: "100vh",
+          overflow: "hidden",
+          display: "flex",
+          flexDirection: "column",
+        }}
+      >
+        <Title />
+        <Header />
+
+        <DeleteChatMenu
+          dispatch={dispatch}
+          deleteMenuAnchor={deleteMenuAnchor}
+        />
+
+        {isLoading ? (
+          <Skeleton />
+        ) : (
+          <Drawer open={isMobile} onClose={handleMobileClose}>
+            <ChatList
+              w="70vw"
+              chats={data?.chats}
+              chatId={chatId}
+              handleDeleteChat={handleDeleteChat}
+              newMessagesAlert={newMessagesAlert}
+              onlineUsers={onlineUsers}
+            />
+          </Drawer>
+        )}
+
+        <Box
+          sx={{
+            display: "grid",
+            gridTemplateColumns: {
+              xs: "1fr",
+              sm: "3.5fr 8.5fr",
+              md: "3.2fr 5.8fr 3fr",
+              lg: "2.8fr 6.4fr 2.8fr",
+            },
+            height: "calc(100vh - 4rem)",
+            bgcolor: "#F8FAFC",
+            overflow: "hidden",
+            boxSizing: "border-box",
+          }}
+        >
+          {/* Sidebar Chat List */}
+          <Box
+            sx={{
+              display: { xs: "none", sm: "block" },
+              height: "100%",
+              overflowY: "auto",
+              overflowX: "hidden",
+              borderRight: "1px solid #E2E8F0",
+              bgcolor: "#FFFFFF",
+            }}
+          >
+            {isLoading ? (
+              <Skeleton sx={{ m: 2, height: "80%" }} />
+            ) : (
+              <ChatList
+                chats={data?.chats}
+                chatId={chatId}
+                handleDeleteChat={handleDeleteChat}
+                newMessagesAlert={newMessagesAlert}
+                onlineUsers={onlineUsers}
+              />
+            )}
+          </Box>
+
+          {/* Center Chat Workspace */}
+          <Box
+            sx={{
+              height: "100%",
+              overflow: "hidden",
+              display: "flex",
+              flexDirection: "column",
+            }}
+          >
+            <WrappedComponent {...props} chatId={chatId} user={user} />
+          </Box>
+
+          {/* Right Profile Sidebar */}
+          <Box
+            sx={{
+              display: { xs: "none", md: "block" },
+              height: "100%",
+              padding: "2rem 1.5rem",
+              background: "linear-gradient(180deg, #0F172A 0%, #1E293B 100%)",
+              color: "#FFFFFF",
+              overflowY: "auto",
+              overflowX: "hidden",
+              boxShadow: "-4px 0 20px rgba(0, 0, 0, 0.05)",
+            }}
+          >
+            <Profile user={user} />
+          </Box>
+        </Box>
+      </Box>
+    );
+  };
+};
+
+export default AppLayout;
+</file>
+
+<file path="components/layout/Header.jsx">
+import {
+  Add as AddIcon,
+  ChatBubble as ChatIcon,
+  Group as GroupIcon,
+  Logout as LogoutIcon,
+  Menu as MenuIcon,
+  Notifications as NotificationsIcon,
+  Search as SearchIcon,
+} from "@mui/icons-material";
+import {
+  AppBar,
+  Backdrop,
+  Badge,
+  Box,
+  IconButton,
+  Stack,
+  Toolbar,
+  Tooltip,
+  Typography,
+} from "@mui/material";
+import axios from "axios";
+import React, { Suspense, lazy } from "react";
+import toast from "react-hot-toast";
+import { useDispatch, useSelector } from "react-redux";
+import { useNavigate } from "react-router-dom";
+import { server } from "../../constants/config";
+import { userNotExists } from "../../redux/reducers/auth";
+import { resetNotificationCount } from "../../redux/reducers/chat";
+import {
+  setIsMobile,
+  setIsNewGroup,
+  setIsNotification,
+  setIsSearch,
+} from "../../redux/reducers/misc";
+
+const SearchDialog = lazy(() => import("../specific/Search"));
+const NotifcationDialog = lazy(() => import("../specific/Notifications"));
+const NewGroupDialog = lazy(() => import("../specific/NewGroup"));
+
+const Header = () => {
+  const navigate = useNavigate();
+  const dispatch = useDispatch();
+
+  const { isSearch, isNotification, isNewGroup } = useSelector(
+    (state) => state.misc
+  );
+  const { notificationCount } = useSelector((state) => state.chat);
+
+  const handleMobile = () => dispatch(setIsMobile(true));
+
+  const openSearch = () => dispatch(setIsSearch(true));
+
+  const openNewGroup = () => {
+    dispatch(setIsNewGroup(true));
+  };
+
+  const openNotification = () => {
+    dispatch(setIsNotification(true));
+    dispatch(resetNotificationCount());
+  };
+
+  const navigateToGroup = () => navigate("/groups");
+
+  const logoutHandler = async () => {
+    try {
+      const { data } = await axios.get(`${server}/api/v1/user/logout`, {
+        withCredentials: true,
+      });
+      dispatch(userNotExists());
+      toast.success(data.message);
+    } catch (error) {
+      toast.error(error?.response?.data?.message || "Something went wrong");
+    }
+  };
+
+  return (
+    <>
+      <Box sx={{ flexGrow: 1 }} height={"4rem"}>
+        <AppBar
+          position="static"
+          elevation={0}
+          sx={{
+            background: "linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%)",
+            boxShadow: "0 4px 20px rgba(79, 70, 229, 0.15)",
+            height: "4rem",
+            justifyContent: "center",
+          }}
+        >
+          <Toolbar>
+            <Stack
+              direction="row"
+              alignItems="center"
+              spacing={1.5}
+              sx={{ cursor: "pointer" }}
+              onClick={() => navigate("/")}
+            >
+              <Box
+                sx={{
+                  bgcolor: "rgba(255, 255, 255, 0.2)",
+                  backdropFilter: "blur(8px)",
+                  borderRadius: "10px",
+                  p: 0.8,
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                }}
+              >
+                <ChatIcon sx={{ color: "#ffffff", fontSize: "1.4rem" }} />
+              </Box>
+              <Typography
+                variant="h6"
+                sx={{
+                  display: { xs: "none", sm: "block" },
+                  fontWeight: 800,
+                  letterSpacing: "-0.02em",
+                  color: "#ffffff",
+                  fontSize: "1.3rem",
+                }}
+              >
+                Chattu
+              </Typography>
+            </Stack>
+
+            <Box
+              sx={{
+                display: { xs: "block", sm: "none" },
+                ml: 1,
+              }}
+            >
+              <IconButton color="inherit" onClick={handleMobile}>
+                <MenuIcon />
+              </IconButton>
+            </Box>
+
+            <Box sx={{ flexGrow: 1 }} />
+
+            <Stack direction="row" spacing={1} alignItems="center">
+              <IconBtn
+                title={"Search"}
+                icon={<SearchIcon />}
+                onClick={openSearch}
+              />
+
+              <IconBtn
+                title={"New Group"}
+                icon={<AddIcon />}
+                onClick={openNewGroup}
+              />
+
+              <IconBtn
+                title={"Manage Groups"}
+                icon={<GroupIcon />}
+                onClick={navigateToGroup}
+              />
+
+              <IconBtn
+                title={"Notifications"}
+                icon={<NotificationsIcon />}
+                onClick={openNotification}
+                value={notificationCount}
+              />
+
+              <IconBtn
+                title={"Logout"}
+                icon={<LogoutIcon />}
+                onClick={logoutHandler}
+              />
+            </Stack>
+          </Toolbar>
+        </AppBar>
+      </Box>
+
+      {isSearch && (
+        <Suspense fallback={<Backdrop open />}>
+          <SearchDialog />
+        </Suspense>
+      )}
+
+      {isNotification && (
+        <Suspense fallback={<Backdrop open />}>
+          <NotifcationDialog />
+        </Suspense>
+      )}
+
+      {isNewGroup && (
+        <Suspense fallback={<Backdrop open />}>
+          <NewGroupDialog />
+        </Suspense>
+      )}
+    </>
+  );
+};
+
+const IconBtn = ({ title, icon, onClick, value }) => {
+  return (
+    <Tooltip title={title} arrow placement="bottom">
+      <IconButton
+        color="inherit"
+        size="medium"
+        onClick={onClick}
+        sx={{
+          bgcolor: "rgba(255, 255, 255, 0.1)",
+          backdropFilter: "blur(4px)",
+          borderRadius: "10px",
+          transition: "all 0.2s ease-in-out",
+          "&:hover": {
+            bgcolor: "rgba(255, 255, 255, 0.25)",
+            transform: "translateY(-1px)",
+          },
+        }}
+      >
+        {value ? (
+          <Badge
+            badgeContent={value}
+            color="error"
+            sx={{
+              "& .MuiBadge-badge": {
+                fontWeight: 700,
+                fontSize: "0.7rem",
+              },
+            }}
+          >
+            {icon}
+          </Badge>
+        ) : (
+          icon
+        )}
+      </IconButton>
+    </Tooltip>
+  );
+};
+
+export default Header;
+</file>
+
+<file path="components/layout/Loaders.jsx">
+import { Box, Skeleton, Stack } from "@mui/material";
+import React from "react";
+
+export const LayoutLoader = () => {
+  return (
+    <Box
+      sx={{
+        display: "grid",
+        gridTemplateColumns: {
+          xs: "1fr",
+          sm: "3.5fr 8.5fr",
+          md: "3.2fr 5.8fr 3fr",
+          lg: "2.8fr 6.4fr 2.8fr",
+        },
+        height: "calc(100vh - 4rem)",
+        gap: "1rem",
+        padding: "1rem",
+        bgcolor: "#F8FAFC",
+        boxSizing: "border-box",
+      }}
+    >
+      <Box sx={{ display: { xs: "none", sm: "block" }, height: "100%" }}>
+        <Skeleton variant="rounded" height={"100%"} />
+      </Box>
+
+      <Box sx={{ height: "100%", overflow: "hidden" }}>
+        <Stack spacing={"1rem"}>
+          {Array.from({ length: 8 }).map((_, index) => (
+            <Skeleton key={index} variant="rounded" height={"5rem"} />
+          ))}
+        </Stack>
+      </Box>
+
+      <Box sx={{ display: { xs: "none", md: "block" }, height: "100%" }}>
+        <Skeleton variant="rounded" height={"100%"} />
+      </Box>
+    </Box>
+  );
+};
+
+export const TypingLoader = () => {
+  return (
+    <Stack
+      spacing={"0.5rem"}
+      direction={"row"}
+      padding={"0.5rem"}
+      justifyContent={"center"}
+    >
+      <Skeleton
+        variant="circular"
+        width={12}
+        height={12}
+        sx={{ animationDelay: "0.1s" }}
+      />
+      <Skeleton
+        variant="circular"
+        width={12}
+        height={12}
+        sx={{ animationDelay: "0.2s" }}
+      />
+      <Skeleton
+        variant="circular"
+        width={12}
+        height={12}
+        sx={{ animationDelay: "0.4s" }}
+      />
+      <Skeleton
+        variant="circular"
+        width={12}
+        height={12}
+        sx={{ animationDelay: "0.6s" }}
+      />
+    </Stack>
+  );
+};
+</file>
+
+<file path="components/shared/AvatarCard.jsx">
+import { Avatar, Box } from "@mui/material";
+import React from "react";
+import { transformImage } from "../../lib/features";
+
+const AvatarCard = ({ avatar = [], max = 4 }) => {
+  return (
+    <Box
+      sx={{
+        width: "3.2rem",
+        height: "2.8rem",
+        position: "relative",
+        display: "flex",
+        alignItems: "center",
+        flexShrink: 0,
+      }}
+    >
+      {avatar.length === 1 ? (
+        <Avatar
+          src={transformImage(avatar[0])}
+          alt="Avatar"
+          sx={{
+            width: "2.8rem",
+            height: "2.8rem",
+            border: "2px solid #ffffff",
+            boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
+          }}
+        />
+      ) : (
+        <Box sx={{ position: "relative", width: "100%", height: "100%" }}>
+          {avatar.slice(0, max).map((i, index) => (
+            <Avatar
+              key={Math.random() * 100}
+              src={transformImage(i)}
+              alt={`Avatar ${index}`}
+              sx={{
+                width: "2rem",
+                height: "2rem",
+                position: "absolute",
+                left: `${index * 0.9}rem`,
+                top: `${index * 0.2}rem`,
+                border: "2px solid #ffffff",
+                boxShadow: "0 2px 4px rgba(0,0,0,0.12)",
+                zIndex: index + 1,
+              }}
+            />
+          ))}
+        </Box>
+      )}
+    </Box>
+  );
+};
+
+export default AvatarCard;
+</file>
+
+<file path="components/shared/ChatItem.jsx">
+import { Box, Chip, Stack, Typography } from "@mui/material";
+import { motion } from "framer-motion";
+import React, { memo } from "react";
+import { Link } from "../styles/StyledComponents";
+import AvatarCard from "./AvatarCard";
+
+const ChatItem = ({
+  avatar = [],
+  name,
+  _id,
+  groupChat = false,
+  sameSender,
+  isOnline,
+  newMessageAlert,
+  index = 0,
+  handleDeleteChat,
+}) => {
+  return (
+    <Link
+      sx={{
+        padding: "0",
+        textDecoration: "none",
+        color: "inherit",
+        display: "block",
+        width: "100%",
+      }}
+      to={`/chat/${_id}`}
+      onContextMenu={(e) => handleDeleteChat(e, _id, groupChat)}
+    >
+      <motion.div
+        initial={{ opacity: 0, y: 8 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.03 * index }}
+      >
+        <Box
+          sx={{
+            display: "flex",
+            alignItems: "center",
+            gap: "0.8rem",
+            background: sameSender
+              ? "linear-gradient(135deg, #4F46E5 0%, #6366F1 100%)"
+              : "transparent",
+            color: sameSender ? "#ffffff" : "#0F172A",
+            position: "relative",
+            padding: "0.75rem 0.9rem",
+            margin: "4px 8px",
+            borderRadius: "14px",
+            boxShadow: sameSender
+              ? "0 4px 14px rgba(79, 70, 229, 0.25)"
+              : "none",
+            transition: "all 0.2s ease-in-out",
+            cursor: "pointer",
+            "&:hover": {
+              bgcolor: sameSender ? undefined : "#F1F5F9",
+            },
+          }}
+        >
+          <Box sx={{ position: "relative", flexShrink: 0 }}>
+            <AvatarCard avatar={avatar} />
+            {isOnline && (
+              <Box
+                sx={{
+                  width: "11px",
+                  height: "11px",
+                  borderRadius: "50%",
+                  bgcolor: "#10B981",
+                  border: "2px solid #ffffff",
+                  position: "absolute",
+                  bottom: 0,
+                  right: 0,
+                  zIndex: 10,
+                }}
+              />
+            )}
+          </Box>
+
+          <Stack
+            spacing={0.2}
+            sx={{ flexGrow: 1, minWidth: 0, overflow: "hidden" }}
+          >
+            <Typography
+              variant="subtitle2"
+              sx={{
+                fontWeight: sameSender ? 700 : 600,
+                fontSize: "0.9rem",
+                color: sameSender ? "#ffffff" : "#0F172A",
+                whiteSpace: "nowrap",
+                overflow: "hidden",
+                textOverflow: "ellipsis",
+              }}
+            >
+              {name}
+            </Typography>
+
+            {newMessageAlert && newMessageAlert.count > 0 && (
+              <Chip
+                label={`${newMessageAlert.count} New`}
+                size="small"
+                sx={{
+                  height: "18px",
+                  fontSize: "0.65rem",
+                  fontWeight: 700,
+                  bgcolor: sameSender ? "#ffffff" : "#EC4899",
+                  color: sameSender ? "#4F46E5" : "#ffffff",
+                  width: "fit-content",
+                }}
+              />
+            )}
+          </Stack>
+        </Box>
+      </motion.div>
+    </Link>
+  );
+};
+
+export default memo(ChatItem);
+</file>
+
+<file path="components/shared/MessageComponent.jsx">
+import { Box, Typography } from "@mui/material";
+import { motion } from "framer-motion";
+import React, { memo } from "react";
+import { fileProvider } from "../../lib/features";
+import RenderAttachment from "./RenderAttachment";
+
+const MessageComponent = ({ message, user }) => {
+  const { sender, content, attachments = [], createdAt } = message;
+  const sameSender = sender?._id === user?._id;
+
+  const timeAgo = new Date(createdAt).toLocaleTimeString([], {
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 10 }}
+      animate={{ opacity: 1, y: 0 }}
+      style={{
+        alignSelf: sameSender ? "flex-end" : "flex-start",
+        maxWidth: "75%",
+        marginBottom: "0.8rem",
+      }}
+    >
+      <Box
+        sx={{
+          bgcolor: sameSender ? "#4F46E5" : "#FFFFFF",
+          color: sameSender ? "#FFFFFF" : "#0F172A",
+          padding: "0.8rem 1.1rem",
+          borderRadius: sameSender
+            ? "18px 18px 4px 18px"
+            : "18px 18px 18px 4px",
+          boxShadow: sameSender
+            ? "0 4px 12px rgba(79, 70, 229, 0.2)"
+            : "0 2px 8px rgba(0, 0, 0, 0.05)",
+          border: sameSender ? "none" : "1px solid #E2E8F0",
+          wordBreak: "break-word",
+        }}
+      >
+        {!sameSender && (
+          <Typography
+            variant="caption"
+            sx={{
+              fontWeight: 700,
+              color: "#6366F1",
+              display: "block",
+              marginBottom: "0.2rem",
+            }}
+          >
+            {sender?.name}
+          </Typography>
+        )}
+
+        {content && (
+          <Typography
+            variant="body2"
+            sx={{ fontSize: "0.92rem", lineHeight: 1.5 }}
+          >
+            {content}
+          </Typography>
+        )}
+
+        {attachments.length > 0 && (
+          <Box
+            sx={{
+              marginTop: "0.5rem",
+              display: "flex",
+              flexDirection: "column",
+              gap: "0.5rem",
+            }}
+          >
+            {attachments.map((attachment, index) => {
+              const url = attachment.url;
+              const file = fileProvider(url);
+
+              return (
+                <Box
+                  key={index}
+                  sx={{
+                    borderRadius: "10px",
+                    overflow: "hidden",
+                    maxWidth: "100%",
+                    "& img, & video": {
+                      maxWidth: "100%",
+                      maxHeight: "220px",
+                      objectFit: "cover",
+                      borderRadius: "10px",
+                      display: "block",
+                    },
+                  }}
+                >
+                  <a
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    download
+                    style={{ color: sameSender ? "#E0E7FF" : "#4F46E5" }}
+                  >
+                    {RenderAttachment(file, url)}
+                  </a>
+                </Box>
+              );
+            })}
+          </Box>
+        )}
+
+        <Typography
+          variant="caption"
+          sx={{
+            fontSize: "0.68rem",
+            display: "block",
+            textAlign: "right",
+            marginTop: "0.3rem",
+            opacity: 0.8,
+            color: sameSender ? "#E0E7FF" : "#64748B",
+          }}
+        >
+          {timeAgo}
+        </Typography>
+      </Box>
+    </motion.div>
+  );
+};
+
+export default memo(MessageComponent);
+</file>
+
+<file path="components/shared/RenderAttachment.jsx">
+import React from "react";
+import { transformImage } from "../../lib/features";
+import { FileOpen as FileOpenIcon } from "@mui/icons-material";
+
+const RenderAttachment = (file, url) => {
+  switch (file) {
+    case "video":
+      return <video src={url} preload="none" width={"200px"} controls />;
+
+    case "image":
+      return (
+        <img
+          src={transformImage(url, 200)}
+          alt="Attachement"
+          width={"200px"}
+          height={"150px"}
+          style={{
+            objectFit: "contain",
+          }}
+        />
+      );
+
+    case "audio":
+      return <audio src={url} preload="none" controls />;
+
+    default:
+      return <FileOpenIcon />;
+  }
+};
+
+export default RenderAttachment;
+</file>
+
+<file path="components/shared/Table.jsx">
+import { Box, Container, Paper, Typography } from "@mui/material";
+import { DataGrid } from "@mui/x-data-grid";
+import React from "react";
+
+const Table = ({ rows, columns, heading, rowHeight = 60 }) => {
+  return (
+    <Container
+      maxWidth="lg"
+      sx={{
+        py: 4,
+        minHeight: "100vh",
+      }}
+    >
+      <Paper
+        elevation={0}
+        sx={{
+          padding: { xs: "1.5rem", md: "2rem 3rem" },
+          borderRadius: "20px",
+          width: "100%",
+          overflow: "hidden",
+          background: "#FFFFFF",
+          border: "1px solid #E2E8F0",
+          boxShadow: "0 4px 20px rgba(0, 0, 0, 0.03)",
+        }}
+      >
+        <Typography
+          variant="h5"
+          fontWeight={800}
+          color="#0F172A"
+          sx={{
+            mb: 3,
+            textAlign: "left",
+            letterSpacing: "-0.01em",
+          }}
+        >
+          {heading}
+        </Typography>
+
+        <Box sx={{ height: "calc(100vh - 220px)", width: "100%" }}>
+          <DataGrid
+            rows={rows}
+            columns={columns}
+            rowHeight={rowHeight}
+            disableRowSelectionOnClick
+            sx={{
+              border: "none",
+              fontFamily: "'Plus Jakarta Sans', sans-serif",
+              "& .MuiDataGrid-columnHeaders": {
+                bgcolor: "#0F172A",
+                color: "#FFFFFF",
+                borderRadius: "12px",
+                fontWeight: 700,
+                fontSize: "0.9rem",
+              },
+              "& .MuiDataGrid-columnHeader": {
+                bgcolor: "#0F172A",
+                color: "#FFFFFF",
+              },
+              "& .MuiDataGrid-columnHeaderTitle": {
+                fontWeight: 700,
+                color: "#FFFFFF",
+              },
+              "& .MuiDataGrid-row": {
+                borderRadius: "8px",
+                my: 0.5,
+                "&:hover": {
+                  bgcolor: "#F8FAFC",
+                },
+              },
+              "& .MuiDataGrid-cell": {
+                borderBottom: "1px solid #F1F5F9",
+                alignItems: "center",
+                display: "flex",
+              },
+            }}
+          />
+        </Box>
+      </Paper>
+    </Container>
+  );
+};
+
+export default Table;
+</file>
+
+<file path="components/shared/Title.jsx">
+import React from "react";
+import { Helmet } from "react-helmet-async";
+
+const Title = ({
+  title = "Chat App",
+  description = "this is the Chat App called Chattu",
+}) => {
+  return (
+    <Helmet>
+      <title>{title}</title>
+      <meta name="description" content={description} />
+    </Helmet>
+  );
+};
+
+export default Title;
+</file>
+
+<file path="components/shared/UserItem.jsx">
+import { Add as AddIcon, Remove as RemoveIcon } from "@mui/icons-material";
+import { Avatar, IconButton, ListItem, Stack, Typography } from "@mui/material";
+import React, { memo } from "react";
+import { transformImage } from "../../lib/features";
+
+const UserItem = ({
+  user,
+  handler,
+  handlerIsLoading,
+  isAdded = false,
+  styling = {},
+}) => {
+  const { name, _id, avatar } = user;
+
+  return (
+    <ListItem>
+      <Stack
+        direction={"row"}
+        alignItems={"center"}
+        spacing={"1rem"}
+        width={"100%"}
+        {...styling}
+      >
+        <Avatar src={transformImage(avatar)} />
+
+        <Typography
+          variant="body1"
+          sx={{
+            flexGlow: 1,
+            display: "-webkit-box",
+            WebkitLineClamp: 1,
+            WebkitBoxOrient: "vertical",
+            overflow: "hidden",
+            textOverflow: "ellipsis",
+            width: "100%",
+          }}
+        >
+          {name}
+        </Typography>
+
+        <IconButton
+          size="small"
+          sx={{
+            bgcolor: isAdded ? "error.main" : "primary.main",
+            color: "white",
+            "&:hover": {
+              bgcolor: isAdded ? "error.dark" : "primary.dark",
+            },
+          }}
+          onClick={() => handler(_id)}
+          disabled={handlerIsLoading}
+        >
+          {isAdded ? <RemoveIcon /> : <AddIcon />}
+        </IconButton>
+      </Stack>
+    </ListItem>
+  );
+};
+
+export default memo(UserItem);
+</file>
+
+<file path="components/specific/Charts.jsx">
+import {
+  ArcElement,
+  CategoryScale,
+  Chart as ChartJS,
+  Filler,
+  Legend,
+  LineElement,
+  LinearScale,
+  PointElement,
+  Tooltip,
+} from "chart.js";
+import React from "react";
+import { Doughnut, Line } from "react-chartjs-2";
+import {
+  orange,
+  orangeLight,
+  purple,
+  purpleLight,
+} from "../../constants/color";
+import { getLast7Days } from "../../lib/features";
+
+ChartJS.register(
+  Tooltip,
+  CategoryScale,
+  LinearScale,
+  LineElement,
+  PointElement,
+  Filler,
+  ArcElement,
+  Legend
+);
+
+const labels = getLast7Days();
+
+const lineChartOptions = {
+  responsive: true,
+  plugins: {
+    legend: {
+      display: false,
+    },
+    title: {
+      display: false,
+    },
+  },
+
+  scales: {
+    x: {
+      grid: {
+        display: false,
+      },
+    },
+    y: {
+      beginAtZero: true,
+      grid: {
+        display: false,
+      },
+    },
+  },
+};
+
+const LineChart = ({ value = [] }) => {
+  const data = {
+    labels,
+    datasets: [
+      {
+        data: value,
+        label: "Messages",
+        fill: true,
+        backgroundColor: purpleLight,
+        borderColor: purple,
+      },
+    ],
+  };
+
+  return <Line data={data} options={lineChartOptions} />;
+};
+
+const doughnutChartOptions = {
+  responsive: true,
+  plugins: {
+    legend: {
+      display: false,
+    },
+  },
+  cutout: 120,
+};
+
+const DoughnutChart = ({ value = [], labels = [] }) => {
+  const data = {
+    labels,
+    datasets: [
+      {
+        data: value,
+        backgroundColor: [purpleLight, orangeLight],
+        hoverBackgroundColor: [purple, orange],
+        borderColor: [purple, orange],
+        offset: 40,
+      },
+    ],
+  };
+  return (
+    <Doughnut
+      style={{ zIndex: 10 }}
+      data={data}
+      options={doughnutChartOptions}
+    />
+  );
+};
+
+export { DoughnutChart, LineChart };
+</file>
+
+<file path="components/specific/ChatList.jsx">
+import { Stack } from "@mui/material";
+import React from "react";
+import ChatItem from "../shared/ChatItem";
+
+const ChatList = ({
+  w = "100%",
+  chats = [],
+  chatId,
+  onlineUsers = [],
+  newMessagesAlert = [{ chatId, count: 0 }],
+  handleDeleteChat,
+}) => {
+  return (
+    <Stack
+      width={w}
+      direction={"column"}
+      sx={{
+        overflowX: "hidden",
+        overflowY: "auto",
+        height: "100%",
+        padding: "0.5rem 0",
+      }}
+    >
+      {chats?.map((data, index) => {
+        const { avatar, name, _id, groupChat, members } = data;
+
+        const newMessageAlert = newMessagesAlert.find(
+          (item) => item.chatId === _id,
+        );
+
+        const isOnline = members?.some((member) =>
+          onlineUsers.includes(member),
+        );
+
+        return (
+          <ChatItem
+            index={index}
+            newMessageAlert={newMessageAlert}
+            isOnline={isOnline}
+            avatar={avatar}
+            name={name}
+            _id={_id}
+            key={_id}
+            groupChat={groupChat}
+            sameSender={chatId === _id}
+            handleDeleteChat={handleDeleteChat}
+          />
+        );
+      })}
+    </Stack>
+  );
+};
+
+export default ChatList;
+</file>
+
+<file path="components/specific/NewGroup.jsx">
+import { useInputValidation } from "6pp";
+import {
+  Button,
+  Dialog,
+  DialogTitle,
+  Skeleton,
+  Stack,
+  TextField,
+  Typography,
+} from "@mui/material";
+import React, { useState } from "react";
+import { sampleUsers } from "../../constants/sampleData";
+import UserItem from "../shared/UserItem";
+import { useDispatch, useSelector } from "react-redux";
+import {
+  useAvailableFriendsQuery,
+  useNewGroupMutation,
+} from "../../redux/api/api";
+import { useAsyncMutation, useErrors } from "../../hooks/hook";
+import { setIsNewGroup } from "../../redux/reducers/misc";
+import toast from "react-hot-toast";
+
+const NewGroup = () => {
+  const { isNewGroup } = useSelector((state) => state.misc);
+  const dispatch = useDispatch();
+
+  const { isError, isLoading, error, data } = useAvailableFriendsQuery();
+  const [newGroup, isLoadingNewGroup] = useAsyncMutation(useNewGroupMutation);
+
+  const groupName = useInputValidation("");
+
+  const [selectedMembers, setSelectedMembers] = useState([]);
+
+  const errors = [
+    {
+      isError,
+      error,
+    },
+  ];
+
+  useErrors(errors);
+
+  const selectMemberHandler = (id) => {
+    setSelectedMembers((prev) =>
+      prev.includes(id)
+        ? prev.filter((currElement) => currElement !== id)
+        : [...prev, id]
+    );
+  };
+
+  const submitHandler = () => {
+    if (!groupName.value) return toast.error("Group name is required");
+
+    if (selectedMembers.length < 2)
+      return toast.error("Please Select Atleast 3 Members");
+
+    newGroup("Creating New Group...", {
+      name: groupName.value,
+      members: selectedMembers,
+    });
+
+    closeHandler();
+  };
+
+  const closeHandler = () => {
+    dispatch(setIsNewGroup(false));
+  };
+
+  return (
+    <Dialog onClose={closeHandler} open={isNewGroup}>
+      <Stack p={{ xs: "1rem", sm: "3rem" }} width={"25rem"} spacing={"2rem"}>
+        <DialogTitle textAlign={"center"} variant="h4">
+          New Group
+        </DialogTitle>
+
+        <TextField
+          label="Group Name"
+          value={groupName.value}
+          onChange={groupName.changeHandler}
+        />
+
+        <Typography variant="body1">Members</Typography>
+
+        <Stack>
+          {isLoading ? (
+            <Skeleton />
+          ) : (
+            data?.friends?.map((i) => (
+              <UserItem
+                user={i}
+                key={i._id}
+                handler={selectMemberHandler}
+                isAdded={selectedMembers.includes(i._id)}
+              />
+            ))
+          )}
+        </Stack>
+
+        <Stack direction={"row"} justifyContent={"space-evenly"}>
+          <Button
+            variant="text"
+            color="error"
+            size="large"
+            onClick={closeHandler}
+          >
+            Cancel
+          </Button>
+          <Button
+            variant="contained"
+            size="large"
+            onClick={submitHandler}
+            disabled={isLoadingNewGroup}
+          >
+            Create
+          </Button>
+        </Stack>
+      </Stack>
+    </Dialog>
+  );
+};
+
+export default NewGroup;
+</file>
+
+<file path="components/specific/Notifications.jsx">
+import {
+  Avatar,
+  Button,
+  Dialog,
+  DialogTitle,
+  ListItem,
+  Skeleton,
+  Stack,
+  Typography,
+} from "@mui/material";
+import React, { memo } from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { useAsyncMutation, useErrors } from "../../hooks/hook";
+import {
+  useAcceptFriendRequestMutation,
+  useGetNotificationsQuery,
+} from "../../redux/api/api";
+import { setIsNotification } from "../../redux/reducers/misc";
+import { transformImage } from "../../lib/features";
+
+const Notifications = () => {
+  const { isNotification } = useSelector((state) => state.misc);
+
+  const dispatch = useDispatch();
+
+  const { isLoading, data, error, isError } = useGetNotificationsQuery();
+
+  const [acceptRequest] = useAsyncMutation(useAcceptFriendRequestMutation);
+
+  const friendRequestHandler = async ({ _id, accept }) => {
+    dispatch(setIsNotification(false));
+    await acceptRequest("Accepting...", { requestId: _id, accept });
+  };
+
+  const closeHandler = () => dispatch(setIsNotification(false));
+
+  useErrors([{ error, isError }]);
+
+  return (
+    <Dialog open={isNotification} onClose={closeHandler}>
+      <Stack p={{ xs: "1rem", sm: "2rem" }} maxWidth={"25rem"}>
+        <DialogTitle>Notifications</DialogTitle>
+
+        {isLoading ? (
+          <Skeleton />
+        ) : (
+          <>
+            {data?.allRequests.length > 0 ? (
+              data?.allRequests?.map(({ sender, _id }) => (
+                <NotificationItem
+                  sender={sender}
+                  _id={_id}
+                  handler={friendRequestHandler}
+                  key={_id}
+                />
+              ))
+            ) : (
+              <Typography textAlign={"center"}>0 notifications</Typography>
+            )}
+          </>
+        )}
+      </Stack>
+    </Dialog>
+  );
+};
+
+const NotificationItem = memo(({ sender, _id, handler }) => {
+  const { name, avatar } = sender;
+  return (
+    <ListItem>
+      <Stack
+        direction={"row"}
+        alignItems={"center"}
+        spacing={"1rem"}
+        width={"100%"}
+      >
+        <Avatar src={transformImage(avatar)} />
+
+        <Typography
+          variant="body1"
+          sx={{
+            flexGlow: 1,
+            display: "-webkit-box",
+            WebkitLineClamp: 1,
+            WebkitBoxOrient: "vertical",
+            overflow: "hidden",
+            textOverflow: "ellipsis",
+            width: "100%",
+          }}
+        >
+          {`${name} sent you a friend request.`}
+        </Typography>
+
+        <Stack
+          direction={{
+            xs: "column",
+            sm: "row",
+          }}
+        >
+          <Button onClick={() => handler({ _id, accept: true })}>Accept</Button>
+          <Button color="error" onClick={() => handler({ _id, accept: false })}>
+            Reject
+          </Button>
+        </Stack>
+      </Stack>
+    </ListItem>
+  );
+});
+
+export default Notifications;
+</file>
+
+<file path="components/specific/Profile.jsx">
+import AlternateEmailIcon from "@mui/icons-material/AlternateEmail";
+import CalendarMonthIcon from "@mui/icons-material/CalendarMonth";
+import FaceIcon from "@mui/icons-material/Face";
+import InfoIcon from "@mui/icons-material/Info";
+import { Avatar, Box, Stack, Typography } from "@mui/material";
+import moment from "moment";
+import React from "react";
+import { transformImage } from "../../lib/features";
+
+const Profile = ({ user }) => {
+  return (
+    <Stack
+      spacing={2.5}
+      direction={"column"}
+      alignItems={"center"}
+      width="100%"
+    >
+      {/* Glowing Avatar Wrapper */}
+      <Box
+        sx={{
+          position: "relative",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          mt: 1,
+          mb: 1,
+        }}
+      >
+        {/* Soft Ambient Background Glow */}
+        <Box
+          sx={{
+            position: "absolute",
+            width: 144,
+            height: 144,
+            borderRadius: "50%",
+            background: "linear-gradient(135deg, #6366F1 0%, #EC4899 100%)",
+            filter: "blur(16px)",
+            opacity: 0.45,
+          }}
+        />
+
+        {/* Gradient Border Frame */}
+        <Box
+          sx={{
+            p: "3px",
+            borderRadius: "50%",
+            background: "linear-gradient(135deg, #6366F1 0%, #EC4899 100%)",
+            boxShadow: "0 8px 24px rgba(0,0,0,0.3)",
+            zIndex: 1,
+          }}
+        >
+          <Avatar
+            src={transformImage(user?.avatar?.url)}
+            alt={user?.name || "User Avatar"}
+            sx={{
+              width: 132,
+              height: 132,
+              border: "3px solid #0F172A",
+              objectFit: "cover",
+            }}
+          />
+        </Box>
+      </Box>
+
+      {/* Profile Header */}
+      <Box textAlign="center" mb={1}>
+        <Typography
+          variant="h5"
+          fontWeight={700}
+          sx={{
+            background: "linear-gradient(135deg, #FFFFFF 0%, #CBD5E1 100%)",
+            WebkitBackgroundClip: "text",
+            WebkitTextFillColor: "transparent",
+            letterSpacing: "0.5px",
+          }}
+        >
+          {user?.name || "User Profile"}
+        </Typography>
+        <Typography variant="caption" color="#64748B" fontWeight={500}>
+          @{user?.username || "username"}
+        </Typography>
+      </Box>
+
+      {/* Info Cards Grid */}
+      <Stack spacing={1.5} width="100%">
+        <ProfileCard
+          heading="Bio"
+          text={user?.bio || "No bio available"}
+          Icon={<InfoIcon sx={{ fontSize: 20, color: "#818CF8" }} />}
+          accentColor="rgba(129, 140, 248, 0.12)"
+        />
+        <ProfileCard
+          heading="Username"
+          text={user?.username ? `@${user.username}` : "N/A"}
+          Icon={<AlternateEmailIcon sx={{ fontSize: 20, color: "#F472B6" }} />}
+          accentColor="rgba(244, 114, 182, 0.12)"
+        />
+        <ProfileCard
+          heading="Full Name"
+          text={user?.name}
+          Icon={<FaceIcon sx={{ fontSize: 20, color: "#34D399" }} />}
+          accentColor="rgba(52, 211, 153, 0.12)"
+        />
+        <ProfileCard
+          heading="Member Since"
+          text={
+            user?.createdAt
+              ? moment(user?.createdAt).format("MMMM YYYY")
+              : "Recently"
+          }
+          Icon={<CalendarMonthIcon sx={{ fontSize: 20, color: "#FBBF24" }} />}
+          accentColor="rgba(251, 191, 36, 0.12)"
+        />
+      </Stack>
+    </Stack>
+  );
+};
+
+const ProfileCard = ({ text, Icon, heading, accentColor }) => (
+  <Box
+    sx={{
+      display: "flex",
+      alignItems: "center",
+      gap: 2,
+      bgcolor: "rgba(30, 41, 59, 0.4)",
+      backdropFilter: "blur(12px)",
+      borderRadius: "16px",
+      padding: "0.85rem 1.1rem",
+      border: "1px solid rgba(255, 255, 255, 0.07)",
+      transition: "all 0.25s cubic-bezier(0.4, 0, 0.2, 1)",
+      "&:hover": {
+        bgcolor: "rgba(30, 41, 59, 0.7)",
+        borderColor: "rgba(255, 255, 255, 0.15)",
+        transform: "translateY(-2px)",
+        boxShadow: "0 6px 20px rgba(0, 0, 0, 0.2)",
+      },
+    }}
+  >
+    {/* Icon Badge */}
+    <Box
+      sx={{
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        width: "2.6rem",
+        height: "2.6rem",
+        borderRadius: "12px",
+        bgcolor: accentColor,
+        flexShrink: 0,
+      }}
+    >
+      {Icon}
+    </Box>
+
+    {/* Content */}
+    <Stack spacing={0.2} overflow="hidden" width="100%">
+      <Typography
+        variant="caption"
+        color="#94A3B8"
+        fontWeight={500}
+        sx={{
+          fontSize: "0.72rem",
+          textTransform: "uppercase",
+          letterSpacing: "0.5px",
+        }}
+      >
+        {heading}
+      </Typography>
+      <Typography
+        variant="body2"
+        fontWeight={600}
+        color="#F8FAFC"
+        sx={{
+          wordBreak: "break-word",
+          lineHeight: 1.3,
+        }}
+      >
+        {text || "N/A"}
+      </Typography>
+    </Stack>
+  </Box>
+);
+
+export default Profile;
+</file>
+
+<file path="components/specific/Search.jsx">
+import { useInputValidation } from "6pp";
+import { Search as SearchIcon } from "@mui/icons-material";
+import {
+  Dialog,
+  DialogTitle,
+  InputAdornment,
+  List,
+  Stack,
+  TextField,
+} from "@mui/material";
+import React, { useEffect, useState } from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { useAsyncMutation } from "../../hooks/hook";
+import {
+  useLazySearchUserQuery,
+  useSendFriendRequestMutation,
+} from "../../redux/api/api";
+import { setIsSearch } from "../../redux/reducers/misc";
+import UserItem from "../shared/UserItem";
+
+const Search = () => {
+  const { isSearch } = useSelector((state) => state.misc);
+
+  const [searchUser] = useLazySearchUserQuery();
+
+  const [sendFriendRequest, isLoadingSendFriendRequest] = useAsyncMutation(
+    useSendFriendRequestMutation
+  );
+
+  const dispatch = useDispatch();
+
+  const search = useInputValidation("");
+
+  const [users, setUsers] = useState([]);
+
+  const addFriendHandler = async (id) => {
+    await sendFriendRequest("Sending friend request...", { userId: id });
+  };
+
+  const searchCloseHandler = () => dispatch(setIsSearch(false));
+
+  useEffect(() => {
+    const timeOutId = setTimeout(() => {
+      searchUser(search.value)
+        .then(({ data }) => {
+          if (data?.users) setUsers(data.users);
+        })
+        .catch((e) => console.log(e));
+    }, 1000);
+
+    return () => {
+      clearTimeout(timeOutId);
+    };
+  }, [search.value]);
+
+  return (
+    <Dialog open={isSearch} onClose={searchCloseHandler}>
+      <Stack p={"2rem"} direction={"column"} width={"25rem"}>
+        <DialogTitle textAlign={"center"}>Find People</DialogTitle>
+        <TextField
+          label=""
+          value={search.value}
+          onChange={search.changeHandler}
+          variant="outlined"
+          size="small"
+          InputProps={{
+            startAdornment: (
+              <InputAdornment position="start">
+                <SearchIcon />
+              </InputAdornment>
+            ),
+          }}
+        />
+
+        <List>
+          {users.map((i) => (
+            <UserItem
+              user={i}
+              key={i._id}
+              handler={addFriendHandler}
+              handlerIsLoading={isLoadingSendFriendRequest}
+            />
+          ))}
+        </List>
+      </Stack>
+    </Dialog>
+  );
+};
+
+export default Search;
+</file>
+
+<file path="components/styles/StyledComponents.jsx">
+import { Skeleton, keyframes, styled } from "@mui/material";
+import { Link as LinkComponent } from "react-router-dom";
+import { grayColor, matBlack } from "../../constants/color";
+
+const VisuallyHiddenInput = styled("input")({
+  border: 0,
+  clip: "rect(0 0 0 0)",
+  height: 1,
+  margin: -1,
+  overflow: "hidden",
+  padding: 0,
+  position: "absolute",
+  whiteSpace: "nowrap",
+  width: 1,
+});
+
+const Link = styled(LinkComponent)`
+  text-decoration: none;
+  color: black;
+  padding: 1rem;
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+`;
+
+const InputBox = styled("input")`
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  padding: 0 3rem;
+  border-radius: 1.5rem;
+  background-color: ${grayColor};
+`;
+
+const SearchField = styled("input")`
+  padding: 1rem 2rem;
+  width: 20vmax;
+  border: none;
+  outline: none;
+  border-radius: 1.5rem;
+  background-color: ${grayColor};
+  font-size: 1.1rem;
+`;
+
+const CurveButton = styled("button")`
+  border-radius: 1.5rem;
+  padding: 1rem 2rem;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: ${matBlack};
+  color: white;
+  font-size: 1.1rem;
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+`;
+
+const bounceAnimation = keyframes`
+0% { transform: scale(1); }
+50% { transform: scale(1.5); }
+100% { transform: scale(1); }
+`;
+
+const BouncingSkeleton = styled(Skeleton)(() => ({
+  animation: `${bounceAnimation} 1s infinite`,
+}));
+
+export {
+  CurveButton,
+  SearchField,
+  InputBox,
+  Link,
+  VisuallyHiddenInput,
+  BouncingSkeleton,
+};
+</file>
+
+<file path="constants/color.js">
+export const orange = "#ea7070";
+export const orangeLight = "rgba(234, 112, 112,0.2)";
+
+export const grayColor = "rgba(247,247,247,1)";
+export const lightBlue = "#2694ab";
+export const matBlack = "#1c1c1c";
+export const bgGradient = "linear-gradient(rgb(255 225 209), rgb(249 159 159))";
+
+export const purple = "rgba(75,12,192,1)";
+export const purpleLight = "rgba(75,12,192,0.2)";
+</file>
+
+<file path="constants/config.js">
+export const server = import.meta.env.VITE_SERVER;
+</file>
+
+<file path="constants/events.js">
+const ALERT = "ALERT";
+const REFETCH_CHATS = "REFETCH_CHATS";
+
+const NEW_ATTACHMENT = "NEW_ATTACHMENT";
+const NEW_MESSAGE_ALERT = "NEW_MESSAGE_ALERT";
+
+const NEW_REQUEST = "NEW_REQUEST";
+const NEW_MESSAGE = "NEW_MESSAGE";
+
+const START_TYPING = "START_TYPING";
+const STOP_TYPING = "STOP_TYPING";
+
+const CHAT_JOINED = "CHAT_JOINED";
+const CHAT_LEAVED = "CHAT_LEAVED";
+
+const ONLINE_USERS = "ONLINE_USERS";
+
+export {
+  ALERT,
+  REFETCH_CHATS,
+  NEW_ATTACHMENT,
+  NEW_MESSAGE_ALERT,
+  NEW_REQUEST,
+  NEW_MESSAGE,
+  START_TYPING,
+  STOP_TYPING,
+  CHAT_JOINED,
+  CHAT_LEAVED,
+  ONLINE_USERS,
+};
+</file>
+
+<file path="constants/sampleData.js">
+export const samepleChats = [
+  {
+    avatar: ["https://www.w3schools.com/howto/img_avatar.png"],
+    name: "John Doe",
+    _id: "1",
+    groupChat: false,
+    members: ["1", "2"],
+  },
+
+  {
+    avatar: ["https://www.w3schools.com/howto/img_avatar.png"],
+    name: "John Boi",
+    _id: "2",
+    groupChat: true,
+    members: ["1", "2"],
+  },
+];
+
+export const sampleUsers = [
+  {
+    avatar: "https://www.w3schools.com/howto/img_avatar.png",
+    name: "John Doe",
+    _id: "1",
+  },
+  {
+    avatar: "https://www.w3schools.com/howto/img_avatar.png",
+    name: "John Boi",
+    _id: "2",
+  },
+];
+
+export const sampleNotifications = [
+  {
+    sender: {
+      avatar: "https://www.w3schools.com/howto/img_avatar.png",
+      name: "John Doe",
+    },
+    _id: "1",
+  },
+  {
+    sender: {
+      avatar: "https://www.w3schools.com/howto/img_avatar.png",
+      name: "John Boi",
+    },
+    _id: "2",
+  },
+];
+
+export const sampleMessage = [
+  {
+    attachments: [],
+    content: "L*uda ka Message hai",
+    _id: "sfnsdjkfsdnfkjsbnd",
+    sender: {
+      _id: "user._id",
+      name: "Chaman ",
+    },
+    chat: "chatId",
+    createdAt: "2024-02-12T10:41:30.630Z",
+  },
+
+  {
+    attachments: [
+      {
+        public_id: "asdsad 2",
+        url: "https://www.w3schools.com/howto/img_avatar.png",
+      },
+    ],
+    content: "",
+    _id: "sfnsdjkfsdnfkdddjsbnd",
+    sender: {
+      _id: "sdfsdfsdf",
+      name: "Chaman  2",
+    },
+    chat: "chatId",
+    createdAt: "2024-02-12T10:41:30.630Z",
+  },
+];
+
+export const dashboardData = {
+  users: [
+    {
+      name: "John Doe",
+      avatar: "https://www.w3schools.com/howto/img_avatar.png",
+      _id: "1",
+      username: "john_doe",
+      friends: 20,
+      groups: 5,
+    },
+    {
+      name: "John Boi",
+      avatar: "https://www.w3schools.com/howto/img_avatar.png",
+      _id: "2",
+      username: "john_boi",
+      friends: 20,
+      groups: 25,
+    },
+  ],
+
+  chats: [
+    {
+      name: "LabadBass Group",
+      avatar: ["https://www.w3schools.com/howto/img_avatar.png"],
+      _id: "1",
+      groupChat: false,
+      members: [
+        { _id: "1", avatar: "https://www.w3schools.com/howto/img_avatar.png" },
+        { _id: "2", avatar: "https://www.w3schools.com/howto/img_avatar.png" },
+      ],
+      totalMembers: 2,
+      totalMessages: 20,
+      creator: {
+        name: "John Doe",
+        avatar: "https://www.w3schools.com/howto/img_avatar.png",
+      },
+    },
+    {
+      name: "L*Da Luston Group",
+      avatar: ["https://www.w3schools.com/howto/img_avatar.png"],
+      _id: "2",
+      groupChat: true,
+      members: [
+        { _id: "1", avatar: "https://www.w3schools.com/howto/img_avatar.png" },
+        { _id: "2", avatar: "https://www.w3schools.com/howto/img_avatar.png" },
+      ],
+      totalMembers: 2,
+      totalMessages: 20,
+      creator: {
+        name: "John Boi",
+        avatar: "https://www.w3schools.com/howto/img_avatar.png",
+      },
+    },
+  ],
+
+  messages: [
+    {
+      attachments: [],
+      content: "L*uda ka Message hai",
+      _id: "sfnsdjkfsdnfkjsbnd",
+      sender: {
+        avatar: "https://www.w3schools.com/howto/img_avatar.png",
+        name: "Chaman ",
+      },
+      chat: "chatId",
+      groupChat: false,
+      createdAt: "2024-02-12T10:41:30.630Z",
+    },
+
+    {
+      attachments: [
+        {
+          public_id: "asdsad 2",
+          url: "https://www.w3schools.com/howto/img_avatar.png",
+        },
+      ],
+      content: "",
+      _id: "sfnsdjkfsdnfkdddjsbnd",
+      sender: {
+        avatar: "https://www.w3schools.com/howto/img_avatar.png",
+        name: "Chaman  2",
+      },
+      chat: "chatId",
+      groupChat: true,
+      createdAt: "2024-02-12T10:41:30.630Z",
+    },
+  ],
+};
+</file>
+
+<file path="hooks/hook.jsx">
+import { useEffect, useState } from "react";
+import toast from "react-hot-toast";
+
+const useErrors = (errors = []) => {
+  useEffect(() => {
+    errors.forEach(({ isError, error, fallback }) => {
+      if (isError) {
+        if (fallback) fallback();
+        else {
+          const message =
+            error?.data?.message ||
+            error?.message ||
+            (typeof error === "string" ? error : "Something went wrong");
+          toast.error(message);
+        }
+      }
+    });
+  }, [errors]);
+};
+
+const useAsyncMutation = (mutatationHook) => {
+  const [isLoading, setIsLoading] = useState(false);
+  const [data, setData] = useState(null);
+
+  const [mutate] = mutatationHook();
+
+  const executeMutation = async (toastMessage, ...args) => {
+    setIsLoading(true);
+    const toastId = toast.loading(toastMessage || "Updating data...");
+
+    try {
+      const res = await mutate(...args);
+
+      if (res.data) {
+        toast.success(res.data.message || "Updated data successfully", {
+          id: toastId,
+        });
+        setData(res.data);
+      } else {
+        toast.error(res?.error?.data?.message || "Something went wrong", {
+          id: toastId,
+        });
+      }
+    } catch (error) {
+      console.log(error);
+      toast.error("Something went wrong", { id: toastId });
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  return [executeMutation, isLoading, data];
+};
+
+const useSocketEvents = (socket, handlers) => {
+  useEffect(() => {
+    Object.entries(handlers).forEach(([event, handler]) => {
+      socket.on(event, handler);
+    });
+
+    return () => {
+      Object.entries(handlers).forEach(([event, handler]) => {
+        socket.off(event, handler);
+      });
+    };
+  }, [socket, handlers]);
+};
+
+export { useErrors, useAsyncMutation, useSocketEvents };
+</file>
+
+<file path="lib/features.js">
+import moment from "moment";
+
+export const fileFormat = (url = "") => {
+  const fileExtension = url.split(".").pop().toLowerCase();
+
+  if (
+    fileExtension === "mp4" ||
+    fileExtension === "webm" ||
+    fileExtension === "ogg"
+  ) {
+    return "video";
+  }
+
+  if (fileExtension === "mp3" || fileExtension === "wav") {
+    return "audio";
+  }
+
+  if (
+    fileExtension === "png" ||
+    fileExtension === "jpg" ||
+    fileExtension === "jpeg" ||
+    fileExtension === "gif"
+  ) {
+    return "image";
+  }
+
+  return "file";
+};
+
+// Export alias to maintain backwards compatibility
+export const fileProvider = fileFormat;
+
+export const transformImage = (url = "", width = 100) => {
+  if (typeof url !== "string") {
+    url = url?.url || "";
+  }
+  if (!url) return "";
+
+  const newUrl = url.replace("upload/", `upload/dpr_auto/w_${width}/`);
+
+  return newUrl;
+};
+
+export const getLast7Days = () => {
+  const currentDate = moment();
+  const last7Days = [];
+
+  for (let i = 0; i < 7; i++) {
+    const dayDate = currentDate.clone().subtract(i, "days");
+    const dayName = dayDate.format("dddd");
+
+    last7Days.unshift(dayName);
+  }
+
+  return last7Days;
+};
+
+export const getOrSaveFromStorage = ({ key, value, get }) => {
+  if (get) {
+    return localStorage.getItem(key)
+      ? JSON.parse(localStorage.getItem(key))
+      : null;
+  } else {
+    localStorage.setItem(key, JSON.stringify(value));
+  }
+};
+</file>
+
+<file path="pages/admin/AdminLogin.jsx">
+import { useInputValidation } from "6pp";
+import {
+  Button,
+  Container,
+  Paper,
+  TextField,
+  Typography
+} from "@mui/material";
+import React, { useEffect } from "react";
+import { useDispatch, useSelector } from "react-redux";
+import { Navigate } from "react-router-dom";
+import { bgGradient } from "../../constants/color";
+import { adminLogin, getAdmin } from "../../redux/thunks/admin";
+
+const AdminLogin = () => {
+  const { isAdmin } = useSelector((state) => state.auth);
+
+  const dispatch = useDispatch();
+
+  const secretKey = useInputValidation("");
+
+  const submitHandler = (e) => {
+    e.preventDefault();
+    dispatch(adminLogin(secretKey.value));
+  };
+
+  useEffect(() => {
+    dispatch(getAdmin());
+  }, [dispatch]);
+
+  if (isAdmin) return <Navigate to="/admin/dashboard" />;
+
+  return (
+    <div
+      style={{
+        backgroundImage: bgGradient,
+      }}
+    >
+      <Container
+        component={"main"}
+        maxWidth="xs"
+        sx={{
+          height: "100vh",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+        }}
+      >
+        <Paper
+          elevation={3}
+          sx={{
+            padding: 4,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+          }}
+        >
+          <Typography variant="h5">Admin Login</Typography>
+          <form
+            style={{
+              width: "100%",
+              marginTop: "1rem",
+            }}
+            onSubmit={submitHandler}
+          >
+            <TextField
+              required
+              fullWidth
+              label="Secret Key"
+              type="password"
+              margin="normal"
+              variant="outlined"
+              value={secretKey.value}
+              onChange={secretKey.changeHandler}
+            />
+
+            <Button
+              sx={{
+                marginTop: "1rem",
+              }}
+              variant="contained"
+              color="primary"
+              type="submit"
+              fullWidth
+            >
+              Login
+            </Button>
+          </form>
+        </Paper>
+      </Container>
+    </div>
+  );
+};
+
+export default AdminLogin;
+</file>
+
+<file path="pages/admin/ChatManagement.jsx">
+import { useFetchData } from "6pp";
+import { Avatar, Skeleton, Stack } from "@mui/material";
+import React, { useEffect, useState } from "react";
+import AdminLayout from "../../components/layout/AdminLayout";
+import AvatarCard from "../../components/shared/AvatarCard";
+import Table from "../../components/shared/Table";
+import { server } from "../../constants/config";
+import { useErrors } from "../../hooks/hook";
+import { transformImage } from "../../lib/features";
+
+const columns = [
+  {
+    field: "id",
+    headerName: "ID",
+    headerClassName: "table-header",
+    width: 200,
+  },
+  {
+    field: "avatar",
+    headerName: "Avatar",
+    headerClassName: "table-header",
+    width: 150,
+    renderCell: (params) => <AvatarCard avatar={params.row.avatar} />,
+  },
+
+  {
+    field: "name",
+    headerName: "Name",
+    headerClassName: "table-header",
+    width: 300,
+  },
+
+  {
+    field: "groupChat",
+    headerName: "Group",
+    headerClassName: "table-header",
+    width: 100,
+  },
+  {
+    field: "totalMembers",
+    headerName: "Total Members",
+    headerClassName: "table-header",
+    width: 120,
+  },
+  {
+    field: "members",
+    headerName: "Members",
+    headerClassName: "table-header",
+    width: 400,
+    renderCell: (params) => (
+      <AvatarCard max={100} avatar={params.row.members} />
+    ),
+  },
+  {
+    field: "totalMessages",
+    headerName: "Total Messages",
+    headerClassName: "table-header",
+    width: 120,
+  },
+  {
+    field: "creator",
+    headerName: "Created By",
+    headerClassName: "table-header",
+    width: 250,
+    renderCell: (params) => (
+      <Stack direction="row" alignItems="center" spacing={"1rem"}>
+        <Avatar alt={params.row.creator.name} src={params.row.creator.avatar} />
+        <span>{params.row.creator.name}</span>
+      </Stack>
+    ),
+  },
+];
+
+const ChatManagement = () => {
+  const { loading, data, error } = useFetchData({
+    url: `${server}/api/v1/admin/chats`,
+    key: "dashboard-chats",
+    credentials: "include",
+  });
+
+  useErrors([
+    {
+      isError: error,
+      error: error,
+    },
+  ]);
+
+  const [rows, setRows] = useState([]);
+
+  useEffect(() => {
+    if (data) {
+      setRows(
+        data.chats.map((i) => ({
+          ...i,
+          id: i._id,
+          avatar: i.avatar.map((i) => transformImage(i, 50)),
+          members: i.members.map((i) => transformImage(i.avatar, 50)),
+          creator: {
+            name: i.creator.name,
+            avatar: transformImage(i.creator.avatar, 50),
+          },
+        }))
+      );
+    }
+  }, [data]);
+
+  return (
+    <AdminLayout>
+      {loading ? (
+        <Skeleton height={"100vh"} />
+      ) : (
+        <Table heading={"All Chats"} columns={columns} rows={rows} />
+      )}
+    </AdminLayout>
+  );
+};
+
+export default ChatManagement;
+</file>
+
+<file path="pages/admin/Dashboard.jsx">
+import { useFetchData } from "6pp";
+import {
+  AdminPanelSettings as AdminPanelSettingsIcon,
+  Group as GroupIcon,
+  Message as MessageIcon,
+  Notifications as NotificationsIcon,
+  Person as PersonIcon,
+} from "@mui/icons-material";
+import {
+  Box,
+  Container,
+  Paper,
+  Skeleton,
+  Stack,
+  Typography,
+} from "@mui/material";
+import moment from "moment";
+import React from "react";
+import AdminLayout from "../../components/layout/AdminLayout";
+import { DoughnutChart, LineChart } from "../../components/specific/Charts";
+import {
+  CurveButton,
+  SearchField,
+} from "../../components/styles/StyledComponents";
+import { matBlack } from "../../constants/color";
+import { server } from "../../constants/config";
+import { useErrors } from "../../hooks/hook";
+
+const Dashboard = () => {
+  const { loading, data, error } = useFetchData({
+    url: `${server}/api/v1/admin/stats`,
+    key: "dashboard-stats",
+    credentials: "include",
+  });
+
+  const { stats } = data || {};
+
+  useErrors([
+    {
+      isError: error,
+      error: error,
+    },
+  ]);
+
+  const Appbar = (
+    <Paper
+      elevation={3}
+      sx={{ padding: "2rem", margin: "2rem 0", borderRadius: "1rem" }}
+    >
+      <Stack direction={"row"} alignItems={"center"} spacing={"1rem"}>
+        <AdminPanelSettingsIcon sx={{ fontSize: "3rem" }} />
+
+        <SearchField placeholder="Search..." />
+
+        <CurveButton>Search</CurveButton>
+        <Box flexGrow={1} />
+        <Typography
+          display={{
+            xs: "none",
+            lg: "block",
+          }}
+          color={"rgba(0,0,0,0.7)"}
+          textAlign={"center"}
+        >
+          {moment().format("dddd, D MMMM YYYY")}
+        </Typography>
+
+        <NotificationsIcon />
+      </Stack>
+    </Paper>
+  );
+
+  const Widgets = (
+    <Stack
+      direction={{
+        xs: "column",
+        sm: "row",
+      }}
+      spacing="2rem"
+      justifyContent="space-between"
+      alignItems={"center"}
+      margin={"2rem 0"}
+    >
+      <Widget
+        title={"Users"}
+        value={stats?.usersCount}
+        Icon={<PersonIcon />}
+        color="linear-gradient(135deg, #6366F1 0%, #4F46E5 100%)"
+      />
+      <Widget
+        title={"Chats"}
+        value={stats?.totalChatsCount}
+        Icon={<GroupIcon />}
+        color="linear-gradient(135deg, #EC4899 0%, #D946EF 100%)"
+      />
+      <Widget
+        title={"Messages"}
+        value={stats?.messagesCount}
+        Icon={<MessageIcon />}
+        color="linear-gradient(135deg, #10B981 0%, #059669 100%)"
+      />
+    </Stack>
+  );
+
+  return (
+    <AdminLayout>
+      {loading ? (
+        <Skeleton height={"100vh"} />
+      ) : (
+        <Container component={"main"} maxWidth="lg" sx={{ py: 3 }}>
+          {Appbar}
+
+          <Stack
+            direction={{
+              xs: "column",
+              lg: "row",
+            }}
+            flexWrap={"wrap"}
+            justifyContent={"center"}
+            alignItems={{
+              xs: "center",
+              lg: "stretch",
+            }}
+            sx={{ gap: "2rem" }}
+          >
+            <Paper
+              elevation={0}
+              sx={{
+                padding: "2rem",
+                borderRadius: "20px",
+                width: "100%",
+                maxWidth: "45rem",
+                border: "1px solid #E2E8F0",
+                background: "#FFFFFF",
+              }}
+            >
+              <Typography margin={"0 0 1.5rem 0"} variant="h5" fontWeight={800}>
+                Message Analytics
+              </Typography>
+
+              <LineChart value={stats?.messagesChart || []} />
+            </Paper>
+
+            <Paper
+              elevation={0}
+              sx={{
+                padding: "2rem",
+                borderRadius: "20px",
+                display: "flex",
+                justifyContent: "center",
+                alignItems: "center",
+                width: { xs: "100%", sm: "50%" },
+                position: "relative",
+                maxWidth: "25rem",
+                border: "1px solid #E2E8F0",
+                background: "#FFFFFF",
+              }}
+            >
+              <DoughnutChart
+                labels={["Single Chats", "Group Chats"]}
+                value={[
+                  stats?.totalChatsCount - stats?.groupsCount || 0,
+                  stats?.groupsCount || 0,
+                ]}
+              />
+
+              <Stack
+                position={"absolute"}
+                direction={"row"}
+                justifyContent={"center"}
+                alignItems={"center"}
+                spacing={"0.5rem"}
+                width={"100%"}
+                height={"100%"}
+              >
+                <GroupIcon sx={{ color: "#6366F1" }} />
+                <Typography fontWeight={700} color="#64748B">
+                  Vs
+                </Typography>
+                <PersonIcon sx={{ color: "#EC4899" }} />
+              </Stack>
+            </Paper>
+          </Stack>
+
+          {Widgets}
+        </Container>
+      )}
+    </AdminLayout>
+  );
+};
+
+const Widget = ({ title, value = 0, Icon, color }) => (
+  <Paper
+    elevation={0}
+    sx={{
+      padding: "1.8rem",
+      borderRadius: "20px",
+      width: "100%",
+      maxWidth: "20rem",
+      background: "#FFFFFF",
+      border: "1px solid #E2E8F0",
+      boxShadow: "0 4px 20px rgba(0, 0, 0, 0.03)",
+      transition: "all 0.2s ease-in-out",
+      "&:hover": {
+        transform: "translateY(-3px)",
+        boxShadow: "0 10px 25px rgba(0, 0, 0, 0.06)",
+      },
+    }}
+  >
+    <Stack direction="row" alignItems="center" spacing="1.2rem">
+      <Box
+        sx={{
+          background: color || "linear-gradient(135deg, #6366F1 0%, #4F46E5 100%)",
+          borderRadius: "16px",
+          width: "4.2rem",
+          height: "4.2rem",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          color: "#FFFFFF",
+          boxShadow: "0 8px 16px rgba(79, 70, 229, 0.2)",
+        }}
+      >
+        {React.cloneElement(Icon, { sx: { fontSize: "2rem" } })}
+      </Box>
+      <Stack spacing={0.2}>
+        <Typography variant="h4" fontWeight={800} color="#0F172A">
+          {value}
+        </Typography>
+        <Typography variant="body2" color="#64748B" fontWeight={600}>
+          {title}
+        </Typography>
+      </Stack>
+    </Stack>
+  </Paper>
+);
+
+export default Dashboard;
+</file>
+
+<file path="pages/admin/MessageManagement.jsx">
+import { useFetchData } from "6pp";
+import { Avatar, Box, Stack } from "@mui/material";
+import moment from "moment";
+import React, { useEffect, useState } from "react";
+import AdminLayout from "../../components/layout/AdminLayout";
+import RenderAttachment from "../../components/shared/RenderAttachment";
+import Table from "../../components/shared/Table";
+import { server } from "../../constants/config";
+import { useErrors } from "../../hooks/hook";
+import { fileFormat, transformImage } from "../../lib/features";
+
+const columns = [
+  {
+    field: "id",
+    headerName: "ID",
+    headerClassName: "table-header",
+    width: 200,
+  },
+  {
+    field: "attachments",
+    headerName: "Attachments",
+    headerClassName: "table-header",
+    width: 200,
+    renderCell: (params) => {
+      const { attachments } = params.row;
+
+      return attachments?.length > 0
+        ? attachments.map((i) => {
+            const url = i.url;
+            const file = fileFormat(url);
+
+            return (
+              <Box>
+                <a
+                  href={url}
+                  download
+                  target="_blank"
+                  style={{
+                    color: "black",
+                  }}
+                >
+                  {RenderAttachment(file, url)}
+                </a>
+              </Box>
+            );
+          })
+        : "No Attachments";
+    },
+  },
+
+  {
+    field: "content",
+    headerName: "Content",
+    headerClassName: "table-header",
+    width: 400,
+  },
+  {
+    field: "sender",
+    headerName: "Sent By",
+    headerClassName: "table-header",
+    width: 200,
+    renderCell: (params) => (
+      <Stack direction={"row"} spacing={"1rem"} alignItems={"center"}>
+        <Avatar alt={params.row.sender.name} src={params.row.sender.avatar} />
+        <span>{params.row.sender.name}</span>
+      </Stack>
+    ),
+  },
+  {
+    field: "chat",
+    headerName: "Chat",
+    headerClassName: "table-header",
+    width: 220,
+  },
+  {
+    field: "groupChat",
+    headerName: "Group Chat",
+    headerClassName: "table-header",
+    width: 100,
+  },
+  {
+    field: "createdAt",
+    headerName: "Time",
+    headerClassName: "table-header",
+    width: 250,
+  },
+];
+
+const MessageManagement = () => {
+  const { loading, data, error } = useFetchData({
+    url: `${server}/api/v1/admin/messages`,
+    key: "dashboard-messages",
+    credentials: "include",
+  });
+
+  useErrors([
+    {
+      isError: error,
+      error: error,
+    },
+  ]);
+
+  const [rows, setRows] = useState([]);
+
+  useEffect(() => {
+    if (data) {
+      setRows(
+        data.messages.map((i) => ({
+          ...i,
+          id: i._id,
+          sender: {
+            name: i.sender.name,
+            avatar: transformImage(i.sender.avatar, 50),
+          },
+          createdAt: moment(i.createdAt).format("MMMM Do YYYY, h:mm:ss a"),
+        }))
+      );
+    }
+  }, [data]);
+
+  return (
+    <AdminLayout>
+      {loading ? (
+        <Skeleton height={"100vh"} />
+      ) : (
+        <Table
+          heading={"All Messages"}
+          columns={columns}
+          rows={rows}
+          rowHeight={200}
+        />
+      )}
+    </AdminLayout>
+  );
+};
+
+export default MessageManagement;
+</file>
+
+<file path="pages/admin/UserManagement.jsx">
+import { useFetchData } from "6pp";
+import { Avatar, Skeleton } from "@mui/material";
+import React, { useEffect, useState } from "react";
+import AdminLayout from "../../components/layout/AdminLayout";
+import Table from "../../components/shared/Table";
+import { server } from "../../constants/config";
+import { useErrors } from "../../hooks/hook";
+import { transformImage } from "../../lib/features";
+
+const columns = [
+  {
+    field: "id",
+    headerName: "ID",
+    headerClassName: "table-header",
+    width: 200,
+  },
+  {
+    field: "avatar",
+    headerName: "Avatar",
+    headerClassName: "table-header",
+    width: 150,
+    renderCell: (params) => (
+      <Avatar alt={params.row.name} src={params.row.avatar} />
+    ),
+  },
+
+  {
+    field: "name",
+    headerName: "Name",
+    headerClassName: "table-header",
+    width: 200,
+  },
+  {
+    field: "username",
+    headerName: "Username",
+    headerClassName: "table-header",
+    width: 200,
+  },
+  {
+    field: "friends",
+    headerName: "Friends",
+    headerClassName: "table-header",
+    width: 150,
+  },
+  {
+    field: "groups",
+    headerName: "Groups",
+    headerClassName: "table-header",
+    width: 200,
+  },
+];
+const UserManagement = () => {
+  const { loading, data, error } = useFetchData({
+    url: `${server}/api/v1/admin/users`,
+    key: "dashboard-users",
+    credentials: "include",
+  });
+
+  useErrors([
+    {
+      isError: error,
+      error: error,
+    },
+  ]);
+
+  const [rows, setRows] = useState([]);
+
+  useEffect(() => {
+    if (data) {
+      setRows(
+        data.users.map((i) => ({
+          ...i,
+          id: i._id,
+          avatar: transformImage(i.avatar, 50),
+        }))
+      );
+    }
+  }, [data]);
+
+  return (
+    <AdminLayout>
+      {loading ? (
+        <Skeleton height={"100vh"} />
+      ) : (
+        <Table heading={"All Users"} columns={columns} rows={rows} />
+      )}
+    </AdminLayout>
+  );
+};
+
+export default UserManagement;
+</file>
+
+<file path="pages/Chat.jsx">
+import {
+  AttachFile as AttachFileIcon,
+  Send as SendIcon,
+} from "@mui/icons-material";
+import {
+  Box,
+  CircularProgress,
+  IconButton,
+  Stack,
+  TextField,
+} from "@mui/material";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import axios from "axios";
+import React, { useCallback, useEffect, useRef, useState } from "react";
+import { useDispatch } from "react-redux";
+import FileMenu from "../components/dialogs/FileMenu";
+import AppLayout from "../components/layout/AppLayout";
+import MessageComponent from "../components/shared/MessageComponent";
+import { server } from "../constants/config";
+import { NEW_MESSAGE } from "../constants/events";
+import { useSocketEvents } from "../hooks/hook";
+import { setIsFileMenu } from "../redux/reducers/misc";
+import { getSocket } from "../socket";
+
+// API Fetchers
+const fetchChatDetails = async (chatId) => {
+  const { data } = await axios.get(
+    `${server}/api/v1/chat/${chatId}?populate=true`,
+    { withCredentials: true },
+  );
+  return data;
+};
+
+const fetchMessages = async (chatId, page) => {
+  const { data } = await axios.get(
+    `${server}/api/v1/chat/message/${chatId}?page=${page}`,
+    { withCredentials: true },
+  );
+  return data;
+};
+
+const Chat = ({ chatId, user }) => {
+  const containerRef = useRef(null);
+  const bottomRef = useRef(null);
+  const dispatch = useDispatch();
+  const socket = getSocket();
+  const queryClient = useQueryClient();
+
+  const [message, setMessage] = useState("");
+  const [page, setPage] = useState(1);
+  const [fileMenuAnchor, setFileMenuAnchor] = useState(null);
+
+  useEffect(() => {
+    setPage(1);
+    setMessage("");
+  }, [chatId]);
+
+  // 1. Fetch Chat Details
+  const { data: chatDetailsData, isLoading: isDetailsLoading } = useQuery({
+    queryKey: ["chatDetails", chatId],
+    queryFn: () => fetchChatDetails(chatId),
+    enabled: !!chatId,
+    staleTime: 1000 * 60 * 5,
+  });
+
+  // 2. Fetch Messages
+  const { data: messagesData, isLoading: isMessagesLoading } = useQuery({
+    queryKey: ["messages", chatId, page],
+    queryFn: () => fetchMessages(chatId, page),
+    enabled: !!chatId,
+    staleTime: 1000 * 60 * 5,
+  });
+
+  const messages = messagesData?.messages || [];
+
+  const handleFileOpen = (e) => {
+    dispatch(setIsFileMenu(true));
+    setFileMenuAnchor(e.currentTarget);
+  };
+
+  // 3. Optimistic Submit Handler (Renders message instantly on Enter/Send)
+  const submitHandler = (e) => {
+    e.preventDefault();
+    if (!message.trim()) return;
+
+    const messageText = message;
+    setMessage(""); // Instant input clear for UX
+
+    const rawMembers = chatDetailsData?.chat?.members || [];
+    const memberIds = rawMembers.map((m) =>
+      typeof m === "object" ? m._id || m.id : m,
+    );
+
+    const tempId = `temp-${Date.now()}`;
+    const optimisticMessage = {
+      _id: tempId,
+      content: messageText,
+      sender: {
+        _id: user?._id || user?.id,
+        name: user?.name,
+      },
+      chat: chatId,
+      createdAt: new Date().toISOString(),
+    };
+
+    // Update active TanStack query cache immediately
+    queryClient.setQueryData(["messages", chatId, page], (oldData) => {
+      if (!oldData) return { messages: [optimisticMessage] };
+      return {
+        ...oldData,
+        messages: [...(oldData.messages || []), optimisticMessage],
+      };
+    });
+
+    // Send payload over socket
+    socket.emit(NEW_MESSAGE, {
+      chatId,
+      members: memberIds,
+      message: messageText,
+    });
+  };
+
+  // 4. Real-time Socket Event Listener with Type Safety & Deduplication
+  const newMessageHandler = useCallback(
+    (data) => {
+      if (String(data.chatId) !== String(chatId)) return;
+
+      queryClient.setQueryData(["messages", chatId, page], (oldData) => {
+        if (!oldData) return { messages: [data.message] };
+
+        const currentList = oldData.messages || [];
+
+        // Deduplicate against temp message or identical IDs
+        const filteredList = currentList.filter((m) => {
+          if (typeof m._id === "string" && m._id.startsWith("temp-")) {
+            return m.content !== data.message.content;
+          }
+          return String(m._id) !== String(data.message._id);
+        });
+
+        return {
+          ...oldData,
+          messages: [...filteredList, data.message],
+        };
+      });
+    },
+    [chatId, page, queryClient],
+  );
+
+  const eventHandlers = {
+    [NEW_MESSAGE]: newMessageHandler,
+  };
+
+  useSocketEvents(socket, eventHandlers);
+
+  useEffect(() => {
+    bottomRef.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages]);
+
+  if (isDetailsLoading || isMessagesLoading) {
+    return (
+      <Box
+        sx={{
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          height: "100%",
+        }}
+      >
+        <CircularProgress />
+      </Box>
+    );
+  }
+
+  return (
+    <Box
+      sx={{
+        display: "flex",
+        flexDirection: "column",
+        height: "100%",
+        overflow: "hidden",
+        bgcolor: "#F8FAFC",
+      }}
+    >
+      <Stack
+        ref={containerRef}
+        sx={{
+          flexGrow: 1,
+          padding: "1.2rem",
+          overflowY: "auto",
+          overflowX: "hidden",
+          display: "flex",
+          flexDirection: "column",
+        }}
+      >
+        {messages.map((i) => (
+          <MessageComponent key={i._id} message={i} user={user} />
+        ))}
+        <div ref={bottomRef} />
+      </Stack>
+
+      <Box
+        component="form"
+        onSubmit={submitHandler}
+        sx={{
+          height: "4.5rem",
+          display: "flex",
+          alignItems: "center",
+          gap: "0.75rem",
+          padding: "0 1.2rem",
+          bgcolor: "#FFFFFF",
+          borderTop: "1px solid #E2E8F0",
+          flexShrink: 0,
+        }}
+      >
+        <IconButton
+          onClick={handleFileOpen}
+          sx={{
+            color: "#64748B",
+            bgcolor: "#F1F5F9",
+            "&:hover": { bgcolor: "#E2E8F0", color: "#4F46E5" },
+          }}
+        >
+          <AttachFileIcon />
+        </IconButton>
+
+        <TextField
+          placeholder="Type a message..."
+          value={message}
+          onChange={(e) => setMessage(e.target.value)}
+          variant="outlined"
+          size="small"
+          fullWidth
+          sx={{
+            "& .MuiOutlinedInput-root": {
+              borderRadius: "2rem",
+              bgcolor: "#F8FAFC",
+              paddingRight: "0.5rem",
+            },
+          }}
+        />
+
+        <IconButton
+          type="submit"
+          sx={{
+            bgcolor: "#4F46E5",
+            color: "#ffffff",
+            padding: "0.6rem",
+            "&:hover": { bgcolor: "#4338CA" },
+          }}
+        >
+          <SendIcon sx={{ fontSize: "1.2rem" }} />
+        </IconButton>
+      </Box>
+
+      <FileMenu anchorE1={fileMenuAnchor} chatId={chatId} />
+    </Box>
+  );
+};
+
+export default AppLayout()(Chat);
+</file>
+
+<file path="pages/Groups.jsx">
+import {
+  Add as AddIcon,
+  Delete as DeleteIcon,
+  Done as DoneIcon,
+  Edit as EditIcon,
+  KeyboardBackspace as KeyboardBackspaceIcon,
+  Menu as MenuIcon,
+} from "@mui/icons-material";
+import {
+  Backdrop,
+  Box,
+  Button,
+  CircularProgress,
+  Drawer,
+  Grid,
+  IconButton,
+  Stack,
+  TextField,
+  Tooltip,
+  Typography,
+} from "@mui/material";
+import React, { Suspense, lazy, memo, useEffect, useState } from "react";
+import { useNavigate, useSearchParams } from "react-router-dom";
+import { LayoutLoader } from "../components/layout/Loaders";
+import AvatarCard from "../components/shared/AvatarCard";
+import { Link } from "../components/styles/StyledComponents";
+import { bgGradient, matBlack } from "../constants/color";
+import { useDispatch, useSelector } from "react-redux";
+import UserItem from "../components/shared/UserItem";
+import { useAsyncMutation, useErrors } from "../hooks/hook";
+import {
+  useChatDetailsQuery,
+  useDeleteChatMutation,
+  useMyGroupsQuery,
+  useRemoveGroupMemberMutation,
+  useRenameGroupMutation,
+} from "../redux/api/api";
+import { setIsAddMember } from "../redux/reducers/misc";
+
+const ConfirmDeleteDialog = lazy(() =>
+  import("../components/dialogs/ConfirmDeleteDialog")
+);
+const AddMemberDialog = lazy(() =>
+  import("../components/dialogs/AddMemberDialog")
+);
+
+const Groups = () => {
+  const chatId = useSearchParams()[0].get("group");
+  const navigate = useNavigate();
+  const dispatch = useDispatch();
+
+  const { isAddMember } = useSelector((state) => state.misc);
+
+  const myGroups = useMyGroupsQuery("");
+
+  const groupDetails = useChatDetailsQuery(
+    { chatId, populate: true },
+    { skip: !chatId }
+  );
+
+  const [updateGroup, isLoadingGroupName] = useAsyncMutation(
+    useRenameGroupMutation
+  );
+
+  const [removeMember, isLoadingRemoveMember] = useAsyncMutation(
+    useRemoveGroupMemberMutation
+  );
+
+  const [deleteGroup, isLoadingDeleteGroup] = useAsyncMutation(
+    useDeleteChatMutation
+  );
+
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isEdit, setIsEdit] = useState(false);
+  const [confirmDeleteDialog, setConfirmDeleteDialog] = useState(false);
+
+  const [groupName, setGroupName] = useState("");
+  const [groupNameUpdatedValue, setGroupNameUpdatedValue] = useState("");
+
+  const [members, setMembers] = useState([]);
+
+  const errors = [
+    {
+      isError: myGroups.isError,
+      error: myGroups.error,
+    },
+    {
+      isError: groupDetails.isError,
+      error: groupDetails.error,
+    },
+  ];
+
+  useErrors(errors);
+
+  useEffect(() => {
+    const groupData = groupDetails.data;
+    if (groupData) {
+      setGroupName(groupData.chat.name);
+      setGroupNameUpdatedValue(groupData.chat.name);
+      setMembers(groupData.chat.members);
+    }
+
+    return () => {
+      setGroupName("");
+      setGroupNameUpdatedValue("");
+      setMembers([]);
+      setIsEdit(false);
+    };
+  }, [groupDetails.data]);
+
+  const navigateBack = () => {
+    navigate("/");
+  };
+
+  const handleMobile = () => {
+    setIsMobileMenuOpen((prev) => !prev);
+  };
+
+  const handleMobileClose = () => setIsMobileMenuOpen(false);
+
+  const updateGroupName = () => {
+    setIsEdit(false);
+    updateGroup("Updating Group Name...", {
+      chatId,
+      name: groupNameUpdatedValue,
+    });
+  };
+
+  const openConfirmDeleteHandler = () => {
+    setConfirmDeleteDialog(true);
+  };
+
+  const closeConfirmDeleteHandler = () => {
+    setConfirmDeleteDialog(false);
+  };
+
+  const openAddMemberHandler = () => {
+    dispatch(setIsAddMember(true));
+  };
+
+  const deleteHandler = () => {
+    deleteGroup("Deleting Group...", chatId);
+    closeConfirmDeleteHandler();
+    navigate("/groups");
+  };
+
+  const removeMemberHandler = (userId) => {
+    removeMember("Removing Member...", { chatId, userId });
+  };
+
+  const IconBtns = (
+    <>
+      <Box
+        sx={{
+          display: {
+            xs: "block",
+            sm: "none",
+            position: "fixed",
+            right: "1rem",
+            top: "1rem",
+          },
+        }}
+      >
+        <IconButton onClick={handleMobile}>
+          <MenuIcon />
+        </IconButton>
+      </Box>
+
+      <Tooltip title="back">
+        <IconButton
+          sx={{
+            position: "absolute",
+            top: "2rem",
+            left: "2rem",
+            bgcolor: matBlack,
+            color: "white",
+            ":hover": {
+              bgcolor: "rgba(0,0,0,0.7)",
+            },
+          }}
+          onClick={navigateBack}
+        >
+          <KeyboardBackspaceIcon />
+        </IconButton>
+      </Tooltip>
+    </>
+  );
+
+  const GroupName = (
+    <Stack
+      direction={"row"}
+      alignItems={"center"}
+      justifyContent={"center"}
+      spacing={"1rem"}
+      padding={"3rem"}
+    >
+      {isEdit ? (
+        <>
+          <TextField
+            value={groupNameUpdatedValue}
+            onChange={(e) => setGroupNameUpdatedValue(e.target.value)}
+          />
+          <IconButton onClick={updateGroupName} disabled={isLoadingGroupName}>
+            <DoneIcon />
+          </IconButton>
+        </>
+      ) : (
+        <>
+          <Typography variant="h4">{groupName}</Typography>
+          <IconButton
+            disabled={isLoadingGroupName}
+            onClick={() => setIsEdit(true)}
+          >
+            <EditIcon />
+          </IconButton>
+        </>
+      )}
+    </Stack>
+  );
+
+  const ButtonGroup = (
+    <Stack
+      direction={{
+        xs: "column-reverse",
+        sm: "row",
+      }}
+      spacing={"1rem"}
+      p={{
+        xs: "0",
+        sm: "1rem",
+        md: "1rem 4rem",
+      }}
+    >
+      <Button
+        size="large"
+        color="error"
+        startIcon={<DeleteIcon />}
+        onClick={openConfirmDeleteHandler}
+      >
+        Delete Group
+      </Button>
+      <Button
+        size="large"
+        variant="contained"
+        startIcon={<AddIcon />}
+        onClick={openAddMemberHandler}
+      >
+        Add Member
+      </Button>
+    </Stack>
+  );
+
+  return myGroups.isLoading ? (
+    <LayoutLoader />
+  ) : (
+    <Grid container height={"100vh"}>
+      <Grid
+        item
+        sx={{
+          display: {
+            xs: "none",
+            sm: "block",
+          },
+        }}
+        sm={4}
+      >
+        <GroupsList myGroups={myGroups?.data?.groups} chatId={chatId} />
+      </Grid>
+
+      <Grid
+        item
+        xs={12}
+        sm={8}
+        sx={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          position: "relative",
+          padding: "1rem 3rem",
+        }}
+      >
+        {IconBtns}
+
+        {groupName && (
+          <>
+            {GroupName}
+
+            <Typography
+              margin={"2rem"}
+              alignSelf={"flex-start"}
+              variant="body1"
+            >
+              Members
+            </Typography>
+
+            <Stack
+              maxWidth={"45rem"}
+              width={"100%"}
+              boxSizing={"border-box"}
+              padding={{
+                sm: "1rem",
+                xs: "0",
+                md: "1rem 4rem",
+              }}
+              spacing={"2rem"}
+              height={"50vh"}
+              overflow={"auto"}
+            >
+              {/* Members */}
+
+              {isLoadingRemoveMember ? (
+                <CircularProgress />
+              ) : (
+                members.map((i) => (
+                  <UserItem
+                    user={i}
+                    key={i._id}
+                    isAdded
+                    styling={{
+                      boxShadow: "0 0 0.5rem  rgba(0,0,0,0.2)",
+                      padding: "1rem 2rem",
+                      borderRadius: "1rem",
+                    }}
+                    handler={removeMemberHandler}
+                  />
+                ))
+              )}
+            </Stack>
+
+            {ButtonGroup}
+          </>
+        )}
+      </Grid>
+
+      {isAddMember && (
+        <Suspense fallback={<Backdrop open />}>
+          <AddMemberDialog chatId={chatId} />
+        </Suspense>
+      )}
+
+      {confirmDeleteDialog && (
+        <Suspense fallback={<Backdrop open />}>
+          <ConfirmDeleteDialog
+            open={confirmDeleteDialog}
+            handleClose={closeConfirmDeleteHandler}
+            deleteHandler={deleteHandler}
+          />
+        </Suspense>
+      )}
+
+      <Drawer
+        sx={{
+          display: {
+            xs: "block",
+            sm: "none",
+          },
+        }}
+        open={isMobileMenuOpen}
+        onClose={handleMobileClose}
+      >
+        <GroupsList
+          w={"50vw"}
+          myGroups={myGroups?.data?.groups}
+          chatId={chatId}
+        />
+      </Drawer>
+    </Grid>
+  );
+};
+
+const GroupsList = ({ w = "100%", myGroups = [], chatId }) => (
+  <Stack
+    width={w}
+    sx={{
+      backgroundImage: bgGradient,
+      height: "100vh",
+      overflow: "auto",
+    }}
+  >
+    {myGroups.length > 0 ? (
+      myGroups.map((group) => (
+        <GroupListItem group={group} chatId={chatId} key={group._id} />
+      ))
+    ) : (
+      <Typography textAlign={"center"} padding="1rem">
+        No groups
+      </Typography>
+    )}
+  </Stack>
+);
+
+const GroupListItem = memo(({ group, chatId }) => {
+  const { name, avatar, _id } = group;
+
+  return (
+    <Link
+      to={`?group=${_id}`}
+      onClick={(e) => {
+        if (chatId === _id) e.preventDefault();
+      }}
+    >
+      <Stack direction={"row"} spacing={"1rem"} alignItems={"center"}>
+        <AvatarCard avatar={avatar} />
+        <Typography>{name}</Typography>
+      </Stack>
+    </Link>
+  );
+});
+
+export default Groups;
+</file>
+
+<file path="pages/Home.jsx">
+import {
+  Forum as ForumIcon,
+  PersonSearch as PersonSearchIcon,
+} from "@mui/icons-material";
+import { Box, Button, Paper, Stack, Typography } from "@mui/material";
+import React from "react";
+import { useDispatch } from "react-redux";
+import AppLayout from "../components/layout/AppLayout";
+import { setIsSearch } from "../redux/reducers/misc";
+
+const Home = () => {
+  const dispatch = useDispatch();
+
+  return (
+    <Box
+      sx={{
+        bgcolor: "#F8FAFC",
+        height: "100%",
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        padding: "2rem",
+        boxSizing: "border-box",
+      }}
+    >
+      <Paper
+        elevation={0}
+        sx={{
+          padding: "3rem 2.5rem",
+          textAlign: "center",
+          maxWidth: "28rem",
+          width: "100%",
+          borderRadius: "24px",
+          background: "#FFFFFF",
+          border: "1px solid #E2E8F0",
+          boxShadow: "0 10px 30px rgba(0, 0, 0, 0.04)",
+        }}
+      >
+        <Stack spacing={3} alignItems="center">
+          <Box
+            sx={{
+              width: "4.5rem",
+              height: "4.5rem",
+              borderRadius: "20px",
+              background: "linear-gradient(135deg, #EEF2FF 0%, #E0E7FF 100%)",
+              display: "flex",
+              justifyContent: "center",
+              alignItems: "center",
+              boxShadow: "0 8px 20px rgba(79, 70, 229, 0.15)",
+            }}
+          >
+            <ForumIcon sx={{ fontSize: "2.3rem", color: "#4F46E5" }} />
+          </Box>
+
+          <Stack spacing={1}>
+            <Typography variant="h5" fontWeight={800} color="#0F172A">
+              Welcome to Chattu!
+            </Typography>
+
+            <Typography
+              variant="body2"
+              color="#64748B"
+              sx={{ lineHeight: 1.6 }}
+            >
+              Select a friend from the left sidebar to start messaging, or
+              search for new people to add.
+            </Typography>
+          </Stack>
+
+          <Button
+            variant="contained"
+            color="primary"
+            startIcon={<PersonSearchIcon />}
+            onClick={() => dispatch(setIsSearch(true))}
+            sx={{
+              borderRadius: "14px",
+              px: 3,
+              py: 1.2,
+              fontWeight: 700,
+              bgcolor: "#4F46E5",
+              "&:hover": { bgcolor: "#4338CA" },
+            }}
+          >
+            Find People
+          </Button>
+        </Stack>
+      </Paper>
+    </Box>
+  );
+};
+
+export default AppLayout()(Home);
+</file>
+
+<file path="pages/Loading.jsx">
+import React from "react";
+
+const Loading = () => {
+  return (
+    <div className="loader-container">
+      <style>{`
+        .loader-container {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          min-height: 100vh;
+          width: 100%;
+        }
+
+        .dotted-loader {
+          width: 100px;
+          height: 100px;
+          border-width: 4px;
+          border-color: #0075ff;
+          border-style: solid solid dotted dotted;
+          border-radius: 50%;
+          position: relative;
+          animation: rotate-right 2s linear infinite;
+        }
+
+        .dotted-loader::before {
+          content: "";
+          position: absolute;
+          left: 0;
+          top: 0;
+          right: 0;
+          bottom: 0;
+          margin: auto;
+          border-width: 4px;
+          border-color: #009688;
+          border-style: solid dotted solid dotted;
+          border-radius: 50%;
+          width: 60px;
+          height: 60px;
+          animation: rotate-left 1s linear infinite;
+        }
+
+        @keyframes rotate-right {
+          from {
+            transform: rotate(0deg);
+          }
+          to {
+            transform: rotate(360deg);
+          }
+        }
+
+        @keyframes rotate-left {
+          from {
+            transform: rotate(0deg);
+          }
+          to {
+            transform: rotate(-360deg);
+          }
+        }
+      `}</style>
+      <div className="dotted-loader"></div>
+    </div>
+  );
+};
+
+export default Loading;
+</file>
+
+<file path="pages/Login.jsx">
+import { useFileHandler, useInputValidation } from "6pp";
+import CameraAltIcon from "@mui/icons-material/CameraAlt";
+import {
+  Avatar,
+  Box,
+  Button,
+  Container,
+  IconButton,
+  Paper,
+  TextField,
+  Typography,
+} from "@mui/material";
+import axios from "axios";
+import React, { useState } from "react";
+import toast from "react-hot-toast";
+import { useDispatch } from "react-redux";
+import { VisuallyHiddenInput } from "../components/styles/StyledComponents";
+import { bgGradient } from "../constants/color";
+import { server } from "../constants/config";
+import { userExists } from "../redux/reducers/auth";
+import { usernameValidator } from "../utils/validator";
+
+const Login = () => {
+  const [isLogin, setIsLogin] = useState(true);
+  const [isLoading, setIsLoading] = useState(false);
+
+  const toggleLogin = () => setIsLogin((prev) => !prev);
+
+  const name = useInputValidation("");
+  const bio = useInputValidation("");
+  const username = useInputValidation("", usernameValidator);
+  const password = useInputValidation("");
+
+  const avatar = useFileHandler("single");
+
+  const dispatch = useDispatch();
+
+  const handleLogin = async (e) => {
+    e.preventDefault();
+
+    const toastId = toast.loading("Logging In...");
+
+    setIsLoading(true);
+    const config = {
+      withCredentials: true,
+      headers: {
+        "Content-Type": "application/json",
+      },
+    };
+
+    try {
+      const { data } = await axios.post(
+        `${server}/api/v1/user/login`,
+        {
+          username: username.value,
+          password: password.value,
+        },
+        config,
+      );
+      dispatch(userExists(data.user));
+      toast.success(data.message, {
+        id: toastId,
+      });
+    } catch (error) {
+      toast.error(error?.response?.data?.message || "Something Went Wrong", {
+        id: toastId,
+      });
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const handleSignUp = async (e) => {
+    e.preventDefault();
+
+    const toastId = toast.loading("Signing Up...");
+    setIsLoading(true);
+
+    const formData = new FormData();
+    formData.append("avatar", avatar.file);
+    formData.append("name", name.value);
+    formData.append("bio", bio.value);
+    formData.append("username", username.value);
+    formData.append("password", password.value);
+
+    const config = {
+      withCredentials: true,
+      headers: {
+        "Content-Type": "multipart/form-data",
+      },
+    };
+
+    try {
+      const { data } = await axios.post(
+        `${server}/api/v1/user/new`,
+        formData,
+        config,
+      );
+
+      dispatch(userExists(data.user));
+      toast.success(data.message, {
+        id: toastId,
+      });
+    } catch (error) {
+      toast.error(error?.response?.data?.message || "Something Went Wrong", {
+        id: toastId,
+      });
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  return (
+    <div
+      style={{
+        backgroundImage: bgGradient,
+      }}
+    >
+      <Container
+        component={"main"}
+        maxWidth="xs"
+        sx={{
+          height: "100vh",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+        }}
+      >
+        <Paper
+          elevation={3}
+          sx={{
+            padding: 4,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+          }}
+        >
+          {isLogin ? (
+            <>
+              <Typography variant="h5">Login</Typography>
+              <form
+                style={{
+                  width: "100%",
+                  marginTop: "1rem",
+                }}
+                onSubmit={handleLogin}
+              >
+                <TextField
+                  required
+                  fullWidth
+                  label="Username"
+                  margin="normal"
+                  variant="outlined"
+                  value={username.value}
+                  onChange={username.changeHandler}
+                />
+
+                <TextField
+                  required
+                  fullWidth
+                  label="Password"
+                  type="password"
+                  margin="normal"
+                  variant="outlined"
+                  value={password.value}
+                  onChange={password.changeHandler}
+                />
+
+                <Button
+                  sx={{
+                    marginTop: "1rem",
+                  }}
+                  variant="contained"
+                  color="primary"
+                  type="submit"
+                  fullWidth
+                  disabled={isLoading}
+                >
+                  Login
+                </Button>
+
+                <Typography textAlign={"center"} m={"1rem"}>
+                  OR
+                </Typography>
+
+                <Button
+                  disabled={isLoading}
+                  fullWidth
+                  variant="text"
+                  onClick={toggleLogin}
+                >
+                  Sign Up Instead
+                </Button>
+              </form>
+            </>
+          ) : (
+            <>
+              <Typography variant="h5">Sign Up</Typography>
+              <form
+                style={{
+                  width: "100%",
+                  marginTop: "1rem",
+                }}
+                onSubmit={handleSignUp}
+              >
+                <Box
+                  sx={{
+                    position: "relative",
+                    width: "10rem",
+                    height: "10rem",
+                    margin: "auto",
+                  }}
+                >
+                  <Avatar
+                    sx={{
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "cover",
+                    }}
+                    src={avatar.preview}
+                  />
+
+                  <IconButton
+                    sx={{
+                      position: "absolute",
+                      bottom: "0.2rem",
+                      right: "0.2rem",
+                      color: "white",
+                      bgcolor: "rgba(0,0,0,0.6)",
+                      padding: "0.5rem",
+                      zIndex: 2,
+                      ":hover": {
+                        bgcolor: "rgba(0,0,0,0.8)",
+                      },
+                    }}
+                    component="label"
+                  >
+                    <CameraAltIcon />
+                    <VisuallyHiddenInput
+                      type="file"
+                      onChange={avatar.changeHandler}
+                    />
+                  </IconButton>
+                </Box>
+
+                {avatar.error && (
+                  <Typography
+                    m={"1rem auto"}
+                    width={"fit-content"}
+                    display={"block"}
+                    color="error"
+                    variant="caption"
+                  >
+                    {avatar.error}
+                  </Typography>
+                )}
+
+                <TextField
+                  required
+                  fullWidth
+                  label="Name"
+                  margin="normal"
+                  variant="outlined"
+                  value={name.value}
+                  onChange={name.changeHandler}
+                />
+
+                <TextField
+                  required
+                  fullWidth
+                  label="Bio"
+                  margin="normal"
+                  variant="outlined"
+                  value={bio.value}
+                  onChange={bio.changeHandler}
+                />
+
+                <TextField
+                  required
+                  fullWidth
+                  label="Username"
+                  margin="normal"
+                  variant="outlined"
+                  value={username.value}
+                  onChange={username.changeHandler}
+                />
+
+                {username.error && (
+                  <Typography color="error" variant="caption">
+                    {username.error}
+                  </Typography>
+                )}
+
+                <TextField
+                  required
+                  fullWidth
+                  label="Password"
+                  type="password"
+                  margin="normal"
+                  variant="outlined"
+                  value={password.value}
+                  onChange={password.changeHandler}
+                />
+
+                <Button
+                  sx={{
+                    marginTop: "1rem",
+                  }}
+                  variant="contained"
+                  color="primary"
+                  type="submit"
+                  fullWidth
+                  disabled={isLoading}
+                >
+                  Sign Up
+                </Button>
+
+                <Typography textAlign={"center"} m={"1rem"}>
+                  OR
+                </Typography>
+
+                <Button
+                  disabled={isLoading}
+                  fullWidth
+                  variant="text"
+                  onClick={toggleLogin}
+                >
+                  Login Instead
+                </Button>
+              </form>
+            </>
+          )}
+        </Paper>
+      </Container>
+    </div>
+  );
+};
+
+export default Login;
+</file>
+
+<file path="pages/NotFound.jsx">
+import React from "react";
+import { Error as ErrorIcon } from "@mui/icons-material";
+import { Container, Stack, Typography } from "@mui/material";
+import { Link } from "react-router-dom";
+
+const NotFound = () => {
+  return (
+    <Container maxWidth="lg" sx={{ height: "100vh" }}>
+      <Stack
+        alignItems={"center"}
+        spacing={"2rem"}
+        justifyContent={"center"}
+        height="100%"
+      >
+        <ErrorIcon sx={{ fontSize: "10rem" }} />
+        <Typography variant="h1">404</Typography>
+        <Typography variant="h3">Not Found</Typography>
+        <Link to="/">Go back to home</Link>
+      </Stack>
+    </Container>
+  );
+};
+
+export default NotFound;
+</file>
+
+<file path="redux/api/api.js">
+import { createApi, fetchBaseQuery } from "@reduxjs/toolkit/query/react";
+import { server } from "../../constants/config";
+
+const api = createApi({
+  reducerPath: "api",
+  baseQuery: fetchBaseQuery({ baseUrl: `${server}/api/v1/` }),
+  tagTypes: ["Chat", "User", "Message"],
+
+  endpoints: (builder) => ({
+    myChats: builder.query({
+      query: () => ({
+        url: "chat/my",
+        credentials: "include",
+      }),
+      providesTags: ["Chat"],
+    }),
+
+    searchUser: builder.query({
+      query: (name) => ({
+        url: `user/search?name=${name}`,
+        credentials: "include",
+      }),
+      providesTags: ["User"],
+    }),
+
+    sendFriendRequest: builder.mutation({
+      query: (data) => ({
+        url: "user/sendrequest",
+        method: "PUT",
+        credentials: "include",
+        body: data,
+      }),
+      invalidatesTags: ["User"],
+    }),
+
+    getNotifications: builder.query({
+      query: () => ({
+        url: `user/notifications`,
+        credentials: "include",
+      }),
+      keepUnusedDataFor: 0,
+    }),
+
+    acceptFriendRequest: builder.mutation({
+      query: (data) => ({
+        url: "user/acceptrequest",
+        method: "PUT",
+        credentials: "include",
+        body: data,
+      }),
+      invalidatesTags: ["Chat"],
+    }),
+
+    chatDetails: builder.query({
+      query: ({ chatId, populate = false }) => {
+        let url = `chat/${chatId}`;
+        if (populate) url += "?populate=true";
+
+        return {
+          url,
+          credentials: "include",
+        };
+      },
+      providesTags: ["Chat"],
+    }),
+
+    getMessages: builder.query({
+      query: ({ chatId, page }) => ({
+        url: `chat/message/${chatId}?page=${page}`,
+        credentials: "include",
+      }),
+      keepUnusedDataFor: 0,
+    }),
+
+    sendAttachments: builder.mutation({
+      query: (data) => ({
+        url: "chat/message",
+        method: "POST",
+        credentials: "include",
+        body: data,
+      }),
+    }),
+
+    myGroups: builder.query({
+      query: () => ({
+        url: "chat/my/groups",
+        credentials: "include",
+      }),
+      providesTags: ["Chat"],
+    }),
+
+    availableFriends: builder.query({
+      query: (chatId) => {
+        let url = `user/friends`;
+        if (chatId) url += `?chatId=${chatId}`;
+
+        return {
+          url,
+          credentials: "include",
+        };
+      },
+      providesTags: ["Chat"],
+    }),
+
+    newGroup: builder.mutation({
+      query: ({ name, members }) => ({
+        url: "chat/new",
+        method: "POST",
+        credentials: "include",
+        body: { name, members },
+      }),
+      invalidatesTags: ["Chat"],
+    }),
+
+    renameGroup: builder.mutation({
+      query: ({ chatId, name }) => ({
+        url: `chat/${chatId}`,
+        method: "PUT",
+        credentials: "include",
+        body: { name },
+      }),
+      invalidatesTags: ["Chat"],
+    }),
+
+    removeGroupMember: builder.mutation({
+      query: ({ chatId, userId }) => ({
+        url: `chat/removemember`,
+        method: "PUT",
+        credentials: "include",
+        body: { chatId, userId },
+      }),
+      invalidatesTags: ["Chat"],
+    }),
+
+    addGroupMembers: builder.mutation({
+      query: ({ members, chatId }) => ({
+        url: `chat/addmembers`,
+        method: "PUT",
+        credentials: "include",
+        body: { members, chatId },
+      }),
+      invalidatesTags: ["Chat"],
+    }),
+
+    deleteChat: builder.mutation({
+      query: (chatId) => ({
+        url: `chat/${chatId}`,
+        method: "DELETE",
+        credentials: "include",
+      }),
+      invalidatesTags: ["Chat"],
+    }),
+
+    leaveGroup: builder.mutation({
+      query: (chatId) => ({
+        url: `chat/leave/${chatId}`,
+        method: "DELETE",
+        credentials: "include",
+      }),
+      invalidatesTags: ["Chat"],
+    }),
+  }),
+});
+
+export default api;
+export const {
+  useMyChatsQuery,
+  useLazySearchUserQuery,
+  useSendFriendRequestMutation,
+  useGetNotificationsQuery,
+  useAcceptFriendRequestMutation,
+  useChatDetailsQuery,
+  useGetMessagesQuery,
+  useSendAttachmentsMutation,
+  useMyGroupsQuery,
+  useAvailableFriendsQuery,
+  useNewGroupMutation,
+  useRenameGroupMutation,
+  useRemoveGroupMemberMutation,
+  useAddGroupMembersMutation,
+  useDeleteChatMutation,
+  useLeaveGroupMutation,
+} = api;
+</file>
+
+<file path="redux/reducers/auth.js">
+import { createSlice } from "@reduxjs/toolkit";
+import { adminLogin, adminLogout, getAdmin } from "../thunks/admin";
+import toast from "react-hot-toast";
+
+const initialState = {
+  user: null,
+  isAdmin: false,
+  loader: true,
+  adminLoader: true,
+};
+
+const authSlice = createSlice({
+  name: "auth",
+  initialState,
+  reducers: {
+    userExists: (state, action) => {
+      state.user = action.payload;
+      state.loader = false;
+    },
+    userNotExists: (state) => {
+      state.user = null;
+      state.loader = false;
+    },
+  },
+
+  extraReducers: (builder) => {
+    builder
+      .addCase(adminLogin.pending, (state) => {
+        state.adminLoader = true;
+      })
+      .addCase(adminLogin.fulfilled, (state, action) => {
+        state.isAdmin = true;
+        state.adminLoader = false;
+        toast.success(action.payload);
+      })
+      .addCase(adminLogin.rejected, (state, action) => {
+        state.isAdmin = false;
+        state.adminLoader = false;
+        toast.error(action.error.message);
+      })
+      .addCase(getAdmin.pending, (state) => {
+        state.adminLoader = true;
+      })
+      .addCase(getAdmin.fulfilled, (state, action) => {
+        if (action.payload) {
+          state.isAdmin = true;
+        } else {
+          state.isAdmin = false;
+        }
+        state.adminLoader = false;
+      })
+      .addCase(getAdmin.rejected, (state) => {
+        state.isAdmin = false;
+        state.adminLoader = false;
+      })
+      .addCase(adminLogout.fulfilled, (state, action) => {
+        state.isAdmin = false;
+        toast.success(action.payload);
+      })
+      .addCase(adminLogout.rejected, (state, action) => {
+        toast.error(action.error.message);
+      });
+  },
+});
+
+export default authSlice;
+export const { userExists, userNotExists } = authSlice.actions;
+</file>
+
+<file path="redux/reducers/chat.js">
+import { createSlice } from "@reduxjs/toolkit";
+import { getOrSaveFromStorage } from "../../lib/features";
+import { NEW_MESSAGE_ALERT } from "../../constants/events";
+
+const initialState = {
+  notificationCount: 0,
+  newMessagesAlert: getOrSaveFromStorage({
+    key: NEW_MESSAGE_ALERT,
+    get: true,
+  }) || [
+    {
+      chatId: "",
+      count: 0,
+    },
+  ],
+};
+
+const chatSlice = createSlice({
+  name: "chat",
+  initialState,
+  reducers: {
+    incrementNotification: (state) => {
+      state.notificationCount += 1;
+    },
+    resetNotificationCount: (state) => {
+      state.notificationCount = 0;
+    },
+
+    setNewMessagesAlert: (state, action) => {
+      const chatId = action.payload.chatId;
+
+      const index = state.newMessagesAlert.findIndex(
+        (item) => item.chatId === chatId
+      );
+
+      if (index !== -1) {
+        state.newMessagesAlert[index].count += 1;
+      } else {
+        state.newMessagesAlert.push({
+          chatId,
+          count: 1,
+        });
+      }
+    },
+
+    removeNewMessagesAlert: (state, action) => {
+      state.newMessagesAlert = state.newMessagesAlert.filter(
+        (item) => item.chatId !== action.payload
+      );
+    },
+  },
+});
+
+export default chatSlice;
+export const {
+  incrementNotification,
+  resetNotificationCount,
+  setNewMessagesAlert,
+  removeNewMessagesAlert,
+} = chatSlice.actions;
+</file>
+
+<file path="redux/reducers/misc.js">
+import { createSlice } from "@reduxjs/toolkit";
+
+const initialState = {
+  isNewGroup: false,
+  isAddMember: false,
+  isNotification: false,
+  isMobile: false,
+  isSearch: false,
+  isFileMenu: false,
+  isDeleteMenu: false,
+  uploadingLoader: false,
+  selectedDeleteChat: {
+    chatId: "",
+    groupChat: false,
+  },
+};
+
+const miscSlice = createSlice({
+  name: "misc",
+  initialState,
+  reducers: {
+    setIsNewGroup: (state, action) => {
+      state.isNewGroup = action.payload;
+    },
+    setIsAddMember: (state, action) => {
+      state.isAddMember = action.payload;
+    },
+    setIsNotification: (state, action) => {
+      state.isNotification = action.payload;
+    },
+    setIsMobile: (state, action) => {
+      state.isMobile = action.payload;
+    },
+    setIsSearch: (state, action) => {
+      state.isSearch = action.payload;
+    },
+    setIsFileMenu: (state, action) => {
+      state.isFileMenu = action.payload;
+    },
+    setIsDeleteMenu: (state, action) => {
+      state.isDeleteMenu = action.payload;
+    },
+    setUploadingLoader: (state, action) => {
+      state.uploadingLoader = action.payload;
+    },
+    setSelectedDeleteChat: (state, action) => {
+      state.selectedDeleteChat = action.payload;
+    },
+  },
+});
+
+export default miscSlice;
+export const {
+  setIsNewGroup,
+  setIsAddMember,
+  setIsNotification,
+  setIsMobile,
+  setIsSearch,
+  setIsFileMenu,
+  setIsDeleteMenu,
+  setUploadingLoader,
+  setSelectedDeleteChat,
+} = miscSlice.actions;
+</file>
+
+<file path="redux/thunks/admin.js">
+import { createAsyncThunk } from "@reduxjs/toolkit";
+import { server } from "../../constants/config";
+import axios from "axios";
+
+const adminLogin = createAsyncThunk("admin/login", async (secretKey) => {
+  try {
+    const config = {
+      withCredentials: true,
+      headers: {
+        "Content-Type": "application/json",
+      },
+    };
+
+    const { data } = await axios.post(
+      `${server}/api/v1/admin/verify`,
+      { secretKey },
+      config
+    );
+
+    return data.message;
+  } catch (error) {
+    throw error.response.data.message;
+  }
+});
+
+const getAdmin = createAsyncThunk("admin/getAdmin", async () => {
+  try {
+    const { data } = await axios.get(`${server}/api/v1/admin/`, {
+      withCredentials: true,
+    });
+
+    return data.admin;
+  } catch (error) {
+    throw error.response.data.message;
+  }
+});
+
+const adminLogout = createAsyncThunk("admin/logout", async () => {
+  try {
+    const { data } = await axios.get(`${server}/api/v1/admin/logout`, {
+      withCredentials: true,
+    });
+
+    return data.message;
+  } catch (error) {
+    throw error.response.data.message;
+  }
+});
+
+export { adminLogin, getAdmin, adminLogout };
+</file>
+
+<file path="redux/store.js">
+import { configureStore } from "@reduxjs/toolkit";
+import authSlice from "./reducers/auth";
+import api from "./api/api";
+import miscSlice from "./reducers/misc";
+import chatSlice from "./reducers/chat";
+
+const store = configureStore({
+  reducer: {
+    [authSlice.name]: authSlice.reducer,
+    [miscSlice.name]: miscSlice.reducer,
+    [chatSlice.name]: chatSlice.reducer,
+    [api.reducerPath]: api.reducer,
+  },
+  middleware: (mid) => [...mid(), api.middleware],
+});
+
+export default store;
+</file>
+
+<file path="utils/validator.js">
+import { isValidUsername } from "6pp";
+
+export const nameValidator = (name) => {
+  if (!name || name.trim() === "") {
+    return { isValid: false, errorMessage: "Name is required" };
+  }
+  if (name.trim().length < 2) {
+    return {
+      isValid: false,
+      errorMessage: "Name must be at least 2 characters long",
+    };
+  }
+  if (name.trim().length > 50) {
+    return { isValid: false, errorMessage: "Name cannot exceed 50 characters" };
+  }
+  if (!/^[a-zA-Z\s'-]+$/.test(name)) {
+    return {
+      isValid: false,
+      errorMessage:
+        "Name can only contain letters, spaces, hyphens, and apostrophes",
+    };
+  }
+  return { isValid: true, errorMessage: "" };
+};
+
+export const usernameValidator = (username) => {
+  if (!username || username.trim() === "") {
+    return { isValid: false, errorMessage: "Username is required" };
+  }
+
+  const result = isValidUsername(username);
+  if (result && !result.isValid) {
+    return {
+      isValid: false,
+      errorMessage: result.errorMessage || "Invalid username",
+    };
+  }
+
+  if (username.length < 3) {
+    return {
+      isValid: false,
+      errorMessage: "Username must be at least 3 characters",
+    };
+  }
+  if (username.length > 20) {
+    return {
+      isValid: false,
+      errorMessage: "Username cannot exceed 20 characters",
+    };
+  }
+  if (!/^[a-zA-Z0-9_]+$/.test(username)) {
+    return {
+      isValid: false,
+      errorMessage:
+        "Username can only contain letters, numbers, and underscores",
+    };
+  }
+
+  return { isValid: true, errorMessage: "" };
+};
+
+export const emailValidator = (email) => {
+  if (!email || email.trim() === "") {
+    return { isValid: false, errorMessage: "Email is required" };
+  }
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailRegex.test(email)) {
+    return {
+      isValid: false,
+      errorMessage: "Please enter a valid email address",
+    };
+  }
+  return { isValid: true, errorMessage: "" };
+};
+
+export const passwordValidator = (password) => {
+  if (!password || password.trim() === "") {
+    return { isValid: false, errorMessage: "Password is required" };
+  }
+  if (password.length < 6) {
+    return {
+      isValid: false,
+      errorMessage: "Password must be at least 6 characters long",
+    };
+  }
+  if (!/[A-Z]/.test(password)) {
+    return {
+      isValid: false,
+      errorMessage: "Password must contain at least one uppercase letter",
+    };
+  }
+  if (!/[a-z]/.test(password)) {
+    return {
+      isValid: false,
+      errorMessage: "Password must contain at least one lowercase letter",
+    };
+  }
+  if (!/[0-9]/.test(password)) {
+    return {
+      isValid: false,
+      errorMessage: "Password must contain at least one number",
+    };
+  }
+  if (!/[^A-Za-z0-9]/.test(password)) {
+    return {
+      isValid: false,
+      errorMessage: "Password must contain at least one special character",
+    };
+  }
+  return { isValid: true, errorMessage: "" };
+};
+</file>
+
+<file path="App.jsx">
+import React, { Suspense, lazy, useEffect } from "react";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import ProtectRoute from "./components/auth/ProtectRoute";
+import { LayoutLoader } from "./components/layout/Loaders";
+import axios from "axios";
+import { server } from "./constants/config";
+import { useDispatch, useSelector } from "react-redux";
+import { userExists, userNotExists } from "./redux/reducers/auth";
+import { Toaster } from "react-hot-toast";
+import { SocketProvider } from "./socket";
+
+const Home = lazy(() => import("./pages/Home"));
+const Login = lazy(() => import("./pages/Login"));
+const Chat = lazy(() => import("./pages/Chat"));
+const Groups = lazy(() => import("./pages/Groups"));
+const NotFound = lazy(() => import("./pages/NotFound"));
+
+const AdminLogin = lazy(() => import("./pages/admin/AdminLogin"));
+const Dashboard = lazy(() => import("./pages/admin/Dashboard"));
+const UserManagement = lazy(() => import("./pages/admin/UserManagement"));
+const ChatManagement = lazy(() => import("./pages/admin/ChatManagement"));
+const MessagesManagement = lazy(
+  () => import("./pages/admin/MessageManagement"),
+);
+
+import { getAdmin } from "./redux/thunks/admin";
+
+const App = () => {
+  const { user, loader } = useSelector((state) => state.auth);
+
+  const dispatch = useDispatch();
+
+  useEffect(() => {
+    dispatch(getAdmin());
+    axios
+      .get(`${server}/api/v1/user/me`, { withCredentials: true })
+      .then(({ data }) => dispatch(userExists(data.user)))
+      .catch((err) => dispatch(userNotExists()));
+  }, [dispatch]);
+
+  return loader ? (
+    <LayoutLoader />
+  ) : (
+    <BrowserRouter>
+      <Suspense fallback={<LayoutLoader />}>
+        <Routes>
+          <Route
+            element={
+              <SocketProvider>
+                <ProtectRoute user={user} />
+              </SocketProvider>
+            }
+          >
+            <Route path="/" element={<Home />} />
+            <Route path="/chat/:chatId" element={<Chat />} />
+            <Route path="/groups" element={<Groups />} />
+          </Route>
+
+          <Route
+            path="/login"
+            element={
+              <ProtectRoute user={!user} redirect="/">
+                <Login />
+              </ProtectRoute>
+            }
+          />
+
+          <Route path="/admin" element={<AdminLogin />} />
+          <Route path="/admin/dashboard" element={<Dashboard />} />
+          <Route path="/admin/users" element={<UserManagement />} />
+          <Route path="/admin/chats" element={<ChatManagement />} />
+          <Route path="/admin/messages" element={<MessagesManagement />} />
+
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Suspense>
+
+      <Toaster position="bottom-center" />
+    </BrowserRouter>
+  );
+};
+
+export default App;
+</file>
+
+<file path="main.jsx">
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App.jsx";
+import { CssBaseline, ThemeProvider } from "@mui/material";
+import { HelmetProvider } from "react-helmet-async";
+import { Provider } from "react-redux";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import store from "./redux/store.js";
+import theme from "./theme.js";
+
+const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      refetchOnWindowFocus: false,
+    },
+  },
+});
+
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <Provider store={store}>
+      <QueryClientProvider client={queryClient}>
+        <ThemeProvider theme={theme}>
+          <HelmetProvider>
+            <CssBaseline />
+            <div onContextMenu={(e) => e.preventDefault()}>
+              <App />
+            </div>
+          </HelmetProvider>
+        </ThemeProvider>
+      </QueryClientProvider>
+    </Provider>
+  </React.StrictMode>,
+);
+</file>
+
+<file path="socket.jsx">
+import { createContext, useMemo, useContext } from "react";
+import io from "socket.io-client";
+import { server } from "./constants/config";
+
+const SocketContext = createContext();
+
+const getSocket = () => useContext(SocketContext);
+
+const SocketProvider = ({ children }) => {
+  const socket = useMemo(() => io(server, { withCredentials: true }), []);
+
+  return (
+    <SocketContext.Provider value={socket}>{children}</SocketContext.Provider>
+  );
+};
+
+export { SocketProvider, getSocket };
+</file>
+
+<file path="theme.js">
+import { createTheme } from "@mui/material/styles";
+
+const theme = createTheme({
+  typography: {
+    fontFamily: "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    h4: {
+      fontWeight: 700,
+      letterSpacing: "-0.02em",
+    },
+    h5: {
+      fontWeight: 700,
+      letterSpacing: "-0.01em",
+    },
+    h6: {
+      fontWeight: 600,
+    },
+    subtitle1: {
+      fontWeight: 600,
+    },
+    button: {
+      textTransform: "none",
+      fontWeight: 600,
+    },
+  },
+  palette: {
+    mode: "light",
+    primary: {
+      main: "#4F46E5",
+      light: "#818CF8",
+      dark: "#3730A3",
+      contrastText: "#ffffff",
+    },
+    secondary: {
+      main: "#EC4899",
+      light: "#F472B6",
+      dark: "#BE185D",
+    },
+    background: {
+      default: "#F8FAFC",
+      paper: "#FFFFFF",
+    },
+    text: {
+      primary: "#0F172A",
+      secondary: "#64748B",
+    },
+  },
+  shape: {
+    borderRadius: 12,
+  },
+  components: {
+    MuiButton: {
+      styleOverrides: {
+        root: {
+          borderRadius: 12,
+          padding: "8px 20px",
+          fontWeight: 600,
+          boxShadow: "none",
+          "&:hover": {
+            boxShadow: "0 4px 12px rgba(79, 70, 229, 0.25)",
+          },
+        },
+        containedPrimary: {
+          background: "linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%)",
+          "&:hover": {
+            background: "linear-gradient(135deg, #4338CA 0%, #6D28D9 100%)",
+          },
+        },
+      },
+    },
+    MuiPaper: {
+      styleOverrides: {
+        root: {
+          borderRadius: 16,
+          boxShadow: "0 4px 20px 0 rgba(0, 0, 0, 0.05)",
+        },
+      },
+    },
+    MuiTextField: {
+      styleOverrides: {
+        root: {
+          "& .MuiOutlinedInput-root": {
+            borderRadius: 12,
+          },
+        },
+      },
+    },
+    MuiDialog: {
+      styleOverrides: {
+        paper: {
+          borderRadius: 20,
+          boxShadow: "0 20px 40px rgba(0, 0, 0, 0.12)",
+        },
+      },
+    },
+  },
+});
+
+export default theme;
+</file>
+
+</files>
